@@ -29,6 +29,12 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
   const completionRecordedRef = useRef(false);
   const quizRecordedRef = useRef(false);
   const [quizStarted, setQuizStarted] = useState(false);
+  const onCompleteRef = useRef(onComplete);
+  const onQuizScoreRef = useRef(onQuizScore);
+  onCompleteRef.current = onComplete;
+  onQuizScoreRef.current = onQuizScore;
+
+  const totalScreens = session.totalScreens || session.lesson?.meta.totalScreens || 0;
 
   useEffect(() => {
     completionRecordedRef.current = false;
@@ -39,8 +45,8 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
   useEffect(() => {
     if (!session.allScreensPassed || completionRecordedRef.current) return;
     completionRecordedRef.current = true;
-    onComplete?.();
-  }, [session.allScreensPassed, onComplete]);
+    onCompleteRef.current?.();
+  }, [session.allScreensPassed]);
 
   useEffect(() => {
     const screen = session.screen;
@@ -52,15 +58,20 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
     if (quizRecordedRef.current) return;
     quizRecordedRef.current = true;
     if (screen.type === "exam") {
-      onQuizScore?.(gradeExam(screen, state).total);
+      onQuizScoreRef.current?.(gradeExam(screen, state).total);
       return;
     }
     const correct = screen.questions.filter(
       (question) => state.answers[question.id] === question.correctOptionId,
     ).length;
     const score = Math.round((correct / screen.questions.length) * 100) / 10;
-    onQuizScore?.(score);
-  }, [onQuizScore, session.screen, session.state]);
+    onQuizScoreRef.current?.(score);
+  }, [
+    session.screen,
+    session.state?.checked,
+    session.state?.passed,
+    session.screen?.type,
+  ]);
 
   return (
     <PracticeAntdProvider>
@@ -94,7 +105,7 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
             <PracticeHeader
               breadcrumb={session.lesson.meta.breadcrumb}
               currentScreen={session.currentScreen + 1}
-              totalScreens={session.lesson.meta.totalScreens}
+              totalScreens={totalScreens}
               completedScreens={session.completedScreens}
               onGoToScreen={(screenNumber) =>
                 session.goToScreen(screenNumber - 1)
@@ -124,7 +135,7 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
 
             <PracticeFooter
               currentScreen={session.currentScreen + 1}
-              totalScreens={session.lesson.meta.totalScreens}
+              totalScreens={totalScreens}
               pendingCount={session.pendingCount}
               canCheck={session.isQuiz ? session.canCheck && quizStarted : session.canCheck}
               canNext={session.canNext}

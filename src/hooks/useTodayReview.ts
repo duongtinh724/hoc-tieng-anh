@@ -25,7 +25,7 @@ export function useTodayReview(args: {
       store: loadVocabStore(),
     });
     setReview(next);
-  }, [args.ready, args.month, args.nextDay, args.selectedDay, doneKey, args.doneDays]);
+  }, [args.ready, args.month, args.nextDay, args.selectedDay, doneKey]);
 
   function openReview() {
     if (!args.ready) return;

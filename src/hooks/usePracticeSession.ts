@@ -379,6 +379,7 @@ export function usePracticeSession(month: number, day: number) {
     screen,
     state,
     currentScreen,
+    totalScreens: shuffledScreens.length,
     validation,
     hintOpen,
     selectedWordId,

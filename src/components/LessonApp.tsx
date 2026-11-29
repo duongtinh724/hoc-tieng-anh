@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { PracticeMenuPanel } from "@/components/practice/PracticeMenuPanel";
 import { PracticePage } from "@/components/practice/PracticePage";
 import { getTotalDays } from "@/data/days";
@@ -47,6 +47,19 @@ export function LessonApp() {
   } = useLessonState();
   const [vocabDue, setVocabDue] = useState(false);
   const totalDays = getTotalDays(state.month);
+  const handlePracticeComplete = useCallback(() => {
+    if (openPracticeDay === null) return;
+    recordPracticeCompletion(state.month, openPracticeDay);
+  }, [openPracticeDay, recordPracticeCompletion, state.month]);
+
+  const handleQuizScore = useCallback(
+    (score: number) => {
+      if (openPracticeDay === null) return;
+      recordQuizScore(state.month, openPracticeDay, score);
+    },
+    [openPracticeDay, recordQuizScore, state.month],
+  );
+
   const todayReview = useTodayReview({
     month: state.month,
     nextDay,
@@ -200,12 +213,8 @@ export function LessonApp() {
         month={state.month}
         day={openPracticeDay}
         onClose={() => setOpenPracticeDay(null)}
-        onComplete={() =>
-          recordPracticeCompletion(state.month, openPracticeDay)
-        }
-        onQuizScore={(score) =>
-          recordQuizScore(state.month, openPracticeDay, score)
-        }
+        onComplete={handlePracticeComplete}
+        onQuizScore={handleQuizScore}
       />
     ) : null}
     {todayReview.open && todayReview.review ? (

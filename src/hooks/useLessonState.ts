@@ -87,8 +87,10 @@ function loadState(): LessonState {
   return applyUrlView(DEFAULT_STATE);
 }
 
+const EMPTY_DONE_DAYS: number[] = [];
+
 function getDoneDays(state: LessonState): number[] {
-  return state.progress[String(state.month)] ?? [];
+  return state.progress[String(state.month)] ?? EMPTY_DONE_DAYS;
 }
 
 export function useLessonState() {
