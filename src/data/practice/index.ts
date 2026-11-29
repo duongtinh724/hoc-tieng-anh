@@ -34,6 +34,7 @@ import { practiceDay03 as practiceDay03M02 } from "@/data/practice/month-02/day-
 import { practiceDay04 as practiceDay04M02 } from "@/data/practice/month-02/day-04";
 import { practiceDay05 as practiceDay05M02 } from "@/data/practice/month-02/day-05";
 import { practiceDay06 as practiceDay06M02 } from "@/data/practice/month-02/day-06";
+import { practiceDay07 as practiceDay07M02 } from "@/data/practice/month-02/day-07";
 import type { PracticeLesson } from "@/types/practice";
 
 const PRACTICE_LESSONS: Record<string, PracticeLesson> = {
@@ -73,6 +74,7 @@ const PRACTICE_LESSONS: Record<string, PracticeLesson> = {
   "2-4": practiceDay04M02,
   "2-5": practiceDay05M02,
   "2-6": practiceDay06M02,
+  "2-7": practiceDay07M02,
 };
 
 export function getPracticeLesson(

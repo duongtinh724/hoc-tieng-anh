@@ -2,360 +2,8 @@
   {
     "day": 1,
     "week": 1,
-    "title": "Present Simple là gì",
-    "aim": "Hiểu Present Simple dùng cho thói quen, sự thật, lịch trình hàng ngày.",
-    "rule": "Present Simple = thì hiện tại đơn. Dùng khi: (1) thói quen — I study every day. (2) sự thật — The sun rises in the east. (3) lịch trình — School starts at 7 a.m. Dấu hiệu: every day, always, usually, sometimes.",
-    "words": [
-      {
-        "en": "every day",
-        "vi": "mỗi ngày"
-      },
-      {
-        "en": "always",
-        "vi": "luôn luôn"
-      },
-      {
-        "en": "usually",
-        "vi": "thường"
-      },
-      {
-        "en": "sometimes",
-        "vi": "đôi khi"
-      },
-      {
-        "en": "often",
-        "vi": "thường xuyên"
-      },
-      {
-        "en": "habit",
-        "vi": "thói quen"
-      },
-      {
-        "en": "routine",
-        "vi": "thói quen hàng ngày"
-      }
-    ],
-    "listen": [
-      {
-        "en": "I study English every day.",
-        "vi": "Tôi học tiếng Anh mỗi ngày."
-      },
-      {
-        "en": "Nam is a student.",
-        "vi": "Nam là học sinh (sự thật)."
-      },
-      {
-        "en": "School starts at 7 a.m.",
-        "vi": "Trường bắt đầu lúc 7 giờ sáng."
-      },
-      {
-        "en": "I usually get up at 6.",
-        "vi": "Tôi thường dậy lúc 6 giờ."
-      },
-      {
-        "en": "She sometimes reads books.",
-        "vi": "Cô ấy đôi khi đọc sách."
-      },
-      {
-        "en": "They play football on Sunday.",
-        "vi": "Họ chơi bóng vào Chủ nhật."
-      }
-    ],
-    "copy": [
-      "Viết bảng: Present Simple = thói quen / sự thật / lịch trình.",
-      "Chép 6 câu nghe. Gạch dưới every day, usually, sometimes."
-    ],
-    "exercise": [
-      "1. I ___ English every day. (study)",
-      "2. School ___ at 7 a.m. (start)",
-      "3. Nam ___ a student. (be → dùng is, sự thật)",
-      "4. She ___ books sometimes. (read)",
-      "5. They ___ football on Sunday. (play)",
-      "6. I usually ___ up at 6. (get)",
-      "7. Dịch: Tôi học tiếng Anh mỗi ngày.",
-      "8. Dịch: Trường bắt đầu lúc 7 giờ sáng."
-    ],
-    "answers": [
-      "1 study",
-      "2 starts",
-      "3 is",
-      "4 reads",
-      "5 play",
-      "6 get",
-      "7 I study English every day.",
-      "8 School starts at 7 a.m."
-    ],
-    "recall": "Nói 3 câu về thói quen của Nam: I study... I usually... I sometimes..."
-  },
-  {
-    "day": 2,
-    "week": 1,
-    "title": "I / You / We / They + động từ (V)",
-    "aim": "Chia đúng động từ (V) nguyên mẫu với I, you, we, they.",
-    "rule": "I / You / We / They + động từ (V) nguyên mẫu, không thêm -s. Ví dụ: I study. You work. We play. They like music.",
-    "words": [
-      {
-        "en": "live",
-        "vi": "sống"
-      },
-      {
-        "en": "work",
-        "vi": "làm việc"
-      },
-      {
-        "en": "play",
-        "vi": "chơi"
-      },
-      {
-        "en": "eat",
-        "vi": "ăn"
-      },
-      {
-        "en": "drink",
-        "vi": "uống"
-      },
-      {
-        "en": "read",
-        "vi": "đọc"
-      },
-      {
-        "en": "watch",
-        "vi": "xem"
-      }
-    ],
-    "listen": [
-      {
-        "en": "I live in Bắc Ninh.",
-        "vi": "Tôi sống ở Bắc Ninh."
-      },
-      {
-        "en": "You work hard.",
-        "vi": "Bạn làm việc chăm chỉ."
-      },
-      {
-        "en": "We study English.",
-        "vi": "Chúng tôi học tiếng Anh."
-      },
-      {
-        "en": "They play football.",
-        "vi": "Họ chơi bóng đá."
-      },
-      {
-        "en": "I eat breakfast at 6.",
-        "vi": "Tôi ăn sáng lúc 6 giờ."
-      },
-      {
-        "en": "We watch TV in the evening.",
-        "vi": "Chúng tôi xem TV buổi tối."
-      }
-    ],
-    "copy": [
-      "Viết bảng: I/You/We/They + động từ (V) nguyên mẫu.",
-      "Chép 6 câu nghe. Đọc to 3 vòng."
-    ],
-    "exercise": [
-      "1. I ___ in Bắc Ninh. (live)",
-      "2. You ___ hard. (work)",
-      "3. We ___ English. (study)",
-      "4. They ___ football. (play)",
-      "5. I ___ breakfast at 6. (eat)",
-      "6. We ___ TV in the evening. (watch)",
-      "7. They ___ books every day. (read)",
-      "8. Viết 2 câu về bản thân: I live... / I study..."
-    ],
-    "answers": [
-      "1 live",
-      "2 work",
-      "3 study",
-      "4 play",
-      "5 eat",
-      "6 watch",
-      "7 read",
-      "8 mẫu: I live in Bắc Ninh. I study English every day."
-    ],
-    "recall": "Nói nhanh: I live, You work, We study, They play."
-  },
-  {
-    "day": 3,
-    "week": 1,
-    "title": "He / She / It + động từ (V) -s",
-    "aim": "Thêm -s/-es vào động từ (V) khi chủ ngữ (S) là he, she, it.",
-    "rule": "He / She / It + động từ (V-s). Quy tắc: thêm -s (play → plays). Đuôi -s/-sh/-ch/-x/-o: thêm -es (watch → watches, go → goes). Đuôi -y (có nguyên âm trước): đổi y→ies (study → studies).",
-    "words": [
-      {
-        "en": "goes",
-        "vi": "đi (he/she/it)"
-      },
-      {
-        "en": "studies",
-        "vi": "học (he/she/it)"
-      },
-      {
-        "en": "watches",
-        "vi": "xem (he/she/it)"
-      },
-      {
-        "en": "likes",
-        "vi": "thích (he/she/it)"
-      },
-      {
-        "en": "plays",
-        "vi": "chơi (he/she/it)"
-      },
-      {
-        "en": "works",
-        "vi": "làm việc (he/she/it)"
-      },
-      {
-        "en": "teaches",
-        "vi": "dạy (he/she/it)"
-      }
-    ],
-    "listen": [
-      {
-        "en": "He goes to school.",
-        "vi": "Anh ấy đi học."
-      },
-      {
-        "en": "She studies English.",
-        "vi": "Cô ấy học tiếng Anh."
-      },
-      {
-        "en": "It rains a lot.",
-        "vi": "Trời mưa nhiều."
-      },
-      {
-        "en": "My teacher teaches English.",
-        "vi": "Cô giáo dạy tiếng Anh."
-      },
-      {
-        "en": "He watches TV at night.",
-        "vi": "Anh ấy xem TV buổi tối."
-      },
-      {
-        "en": "She likes music.",
-        "vi": "Cô ấy thích âm nhạc."
-      }
-    ],
-    "copy": [
-      "Viết bảng: play→plays, go→goes, study→studies, watch→watches.",
-      "Chép 6 câu nghe."
-    ],
-    "exercise": [
-      "1. He ___ to school. (go)",
-      "2. She ___ English. (study)",
-      "3. My teacher ___ math. (teach)",
-      "4. He ___ TV at night. (watch)",
-      "5. She ___ music. (like)",
-      "6. It often ___ in summer. (rain)",
-      "7. He ___ football on Sunday. (play)",
-      "8. Viết 2 câu: She studies... / He plays..."
-    ],
-    "answers": [
-      "1 goes",
-      "2 studies",
-      "3 teaches",
-      "4 watches",
-      "5 likes",
-      "6 rains",
-      "7 plays",
-      "8 mẫu: She studies English. He plays football."
-    ],
-    "recall": "Nói: He goes... She studies... He plays..."
-  },
-  {
-    "day": 4,
-    "week": 1,
-    "title": "Do / Does",
-    "aim": "Dùng do/does trong câu hỏi và phủ định Present Simple.",
-    "rule": "Do + I/you/we/they + động từ (V). Does + he/she/it + động từ (V) (không thêm -s). Ví dụ: Do you study? Does she like music? Does he go to school?",
-    "words": [
-      {
-        "en": "do",
-        "vi": "trợ động từ (Aux) (I/you/we/they)"
-      },
-      {
-        "en": "does",
-        "vi": "trợ động từ (Aux) (he/she/it)"
-      },
-      {
-        "en": "help",
-        "vi": "giúp"
-      },
-      {
-        "en": "know",
-        "vi": "biết"
-      },
-      {
-        "en": "want",
-        "vi": "muốn"
-      },
-      {
-        "en": "need",
-        "vi": "cần"
-      },
-      {
-        "en": "understand",
-        "vi": "hiểu"
-      }
-    ],
-    "listen": [
-      {
-        "en": "Do you study English?",
-        "vi": "Bạn có học tiếng Anh không?"
-      },
-      {
-        "en": "Does she like music?",
-        "vi": "Cô ấy có thích nhạc không?"
-      },
-      {
-        "en": "Do they play football?",
-        "vi": "Họ có chơi bóng không?"
-      },
-      {
-        "en": "Does he go to school?",
-        "vi": "Anh ấy có đi học không?"
-      },
-      {
-        "en": "Do you need help?",
-        "vi": "Bạn có cần giúp không?"
-      },
-      {
-        "en": "Does she understand?",
-        "vi": "Cô ấy có hiểu không?"
-      }
-    ],
-    "copy": [
-      "Viết bảng: Do + I/you/we/they + động từ (V) · Does + he/she/it + động từ (V).",
-      "Chép 6 câu hỏi nghe."
-    ],
-    "exercise": [
-      "1. ___ you study English? (Do/Does)",
-      "2. ___ she like music? (Do/Does)",
-      "3. ___ they play football?",
-      "4. ___ he go to school?",
-      "5. ___ you need help?",
-      "6. ___ she understand the lesson?",
-      "7. Trả lời: Do you study English? (Yes)",
-      "8. Trả lời: Does he go to school? (No)"
-    ],
-    "answers": [
-      "1 Do",
-      "2 Does",
-      "3 Do",
-      "4 Does",
-      "5 Do",
-      "6 Does",
-      "7 Yes, I do.",
-      "8 No, he doesn't."
-    ],
-    "recall": "Hỏi tưởng tượng: Do you...? Does she...?"
-  },
-  {
-    "day": 5,
-    "week": 1,
     "title": "Don't / Doesn't",
-    "aim": "Làm câu phủ định Present Simple với don't và doesn't.",
+    "aim": "Làm câu phủ định Present Simple (bắt đầu Tháng 2 — đã học khẳng định và -s ở Tháng 1 ngày 29–30).",
     "rule": "I/You/We/They + don't + động từ (V). He/She/It + doesn't + động từ (V) nguyên mẫu. Ví dụ: I don't like coffee. She doesn't play games.",
     "words": [
       {
@@ -440,7 +88,268 @@
     "recall": "Nói 3 câu phủ định về bản thân: I don't... I never..."
   },
   {
-    "day": 6,
+    "day": 2,
+    "week": 1,
+    "title": "Do / Does — câu hỏi Yes/No",
+    "aim": "Đặt và trả lời câu hỏi Yes/No với do/does trong Present Simple.",
+    "rule": "Do + I/you/we/they + động từ (V). Does + he/she/it + động từ (V) (không thêm -s). Ví dụ: Do you study? Does she like music? Does he go to school?",
+    "words": [
+      {
+        "en": "do",
+        "vi": "trợ động từ (Aux) (I/you/we/they)"
+      },
+      {
+        "en": "does",
+        "vi": "trợ động từ (Aux) (he/she/it)"
+      },
+      {
+        "en": "help",
+        "vi": "giúp"
+      },
+      {
+        "en": "know",
+        "vi": "biết"
+      },
+      {
+        "en": "want",
+        "vi": "muốn"
+      },
+      {
+        "en": "need",
+        "vi": "cần"
+      },
+      {
+        "en": "understand",
+        "vi": "hiểu"
+      }
+    ],
+    "listen": [
+      {
+        "en": "Do you study English?",
+        "vi": "Bạn có học tiếng Anh không?"
+      },
+      {
+        "en": "Does she like music?",
+        "vi": "Cô ấy có thích nhạc không?"
+      },
+      {
+        "en": "Do they play football?",
+        "vi": "Họ có chơi bóng không?"
+      },
+      {
+        "en": "Does he go to school?",
+        "vi": "Anh ấy có đi học không?"
+      },
+      {
+        "en": "Do you need help?",
+        "vi": "Bạn có cần giúp không?"
+      },
+      {
+        "en": "Does she understand?",
+        "vi": "Cô ấy có hiểu không?"
+      }
+    ],
+    "copy": [
+      "Viết bảng: Do + I/you/we/they + động từ (V) · Does + he/she/it + động từ (V).",
+      "Chép 6 câu hỏi nghe."
+    ],
+    "exercise": [
+      "1. ___ you study English? (Do/Does)",
+      "2. ___ she like music? (Do/Does)",
+      "3. ___ they play football?",
+      "4. ___ he go to school?",
+      "5. ___ you need help?",
+      "6. ___ she understand the lesson?",
+      "7. Trả lời: Do you study English? (Yes)",
+      "8. Trả lời: Does he go to school? (No)"
+    ],
+    "answers": [
+      "1 Do",
+      "2 Does",
+      "3 Do",
+      "4 Does",
+      "5 Do",
+      "6 Does",
+      "7 Yes, I do.",
+      "8 No, he doesn't."
+    ],
+    "recall": "Hỏi tưởng tượng: Do you...? Does she...?"
+  },
+  {
+    "day": 3,
+    "week": 1,
+    "title": "Trạng từ tần suất",
+    "aim": "Dùng always, usually, sometimes, never và đặt đúng vị trí trong câu Present Simple.",
+    "rule": "Trạng từ tần suất (always, usually, often, sometimes, never) thường đứng TRƯỚC động từ thường hoặc SAU to be. Ví dụ: I usually study. She is always happy. Không dùng với -s hai lần: She usually goes (không usually go).",
+    "words": [
+      {
+        "en": "every day",
+        "vi": "mỗi ngày"
+      },
+      {
+        "en": "always",
+        "vi": "luôn luôn"
+      },
+      {
+        "en": "usually",
+        "vi": "thường"
+      },
+      {
+        "en": "sometimes",
+        "vi": "đôi khi"
+      },
+      {
+        "en": "often",
+        "vi": "thường xuyên"
+      },
+      {
+        "en": "habit",
+        "vi": "thói quen"
+      },
+      {
+        "en": "routine",
+        "vi": "thói quen hàng ngày"
+      }
+    ],
+    "listen": [
+      {
+        "en": "I study English every day.",
+        "vi": "Tôi học tiếng Anh mỗi ngày."
+      },
+      {
+        "en": "Nam is a student.",
+        "vi": "Nam là học sinh (sự thật)."
+      },
+      {
+        "en": "School starts at 7 a.m.",
+        "vi": "Trường bắt đầu lúc 7 giờ sáng."
+      },
+      {
+        "en": "I usually get up at 6.",
+        "vi": "Tôi thường dậy lúc 6 giờ."
+      },
+      {
+        "en": "She sometimes reads books.",
+        "vi": "Cô ấy đôi khi đọc sách."
+      },
+      {
+        "en": "They play football on Sunday.",
+        "vi": "Họ chơi bóng vào Chủ nhật."
+      }
+    ],
+    "copy": [
+      "Viết bảng: Present Simple = thói quen / sự thật / lịch trình.",
+      "Chép 6 câu nghe. Gạch dưới every day, usually, sometimes."
+    ],
+    "exercise": [
+      "1. I ___ English every day. (study)",
+      "2. School ___ at 7 a.m. (start)",
+      "3. Nam ___ a student. (be → dùng is, sự thật)",
+      "4. She ___ books sometimes. (read)",
+      "5. They ___ football on Sunday. (play)",
+      "6. I usually ___ up at 6. (get)",
+      "7. Dịch: Tôi học tiếng Anh mỗi ngày.",
+      "8. Dịch: Trường bắt đầu lúc 7 giờ sáng."
+    ],
+    "answers": [
+      "1 study",
+      "2 starts",
+      "3 is",
+      "4 reads",
+      "5 play",
+      "6 get",
+      "7 I study English every day.",
+      "8 School starts at 7 a.m."
+    ],
+    "recall": "Nói 3 câu về thói quen của Nam: I study... I usually... I sometimes..."
+  },
+  {
+    "day": 4,
+    "week": 1,
+    "title": "Đọc và viết về thói quen",
+    "aim": "Viết 4–6 câu Present Simple về thói quen hàng ngày (không từ mới ngoài từ đã học).",
+    "rule": "Dùng câu khẳng định, phủ định và trạng từ tần suất. Mỗi câu 1 ý rõ. Gợi ý: every day, on Sunday, in the morning.",
+    "words": [
+      {
+        "en": "live",
+        "vi": "sống"
+      },
+      {
+        "en": "work",
+        "vi": "làm việc"
+      },
+      {
+        "en": "play",
+        "vi": "chơi"
+      },
+      {
+        "en": "eat",
+        "vi": "ăn"
+      },
+      {
+        "en": "drink",
+        "vi": "uống"
+      },
+      {
+        "en": "read",
+        "vi": "đọc"
+      },
+      {
+        "en": "watch",
+        "vi": "xem"
+      }
+    ],
+    "listen": [
+      {
+        "en": "I live in Bắc Ninh.",
+        "vi": "Tôi sống ở Bắc Ninh."
+      },
+      {
+        "en": "You work hard.",
+        "vi": "Bạn làm việc chăm chỉ."
+      },
+      {
+        "en": "We study English.",
+        "vi": "Chúng tôi học tiếng Anh."
+      },
+      {
+        "en": "They play football.",
+        "vi": "Họ chơi bóng đá."
+      },
+      {
+        "en": "I eat breakfast at 6.",
+        "vi": "Tôi ăn sáng lúc 6 giờ."
+      },
+      {
+        "en": "We watch TV in the evening.",
+        "vi": "Chúng tôi xem TV buổi tối."
+      }
+    ],
+    "copy": [
+      "Viết bảng: I/You/We/They + động từ (V) nguyên mẫu.",
+      "Chép 6 câu nghe. Đọc to 3 vòng."
+    ],
+    "exercise": [
+      "1. Viết 3 câu khẳng định về thói quen của Nam.",
+      "2. Viết 2 câu phủ định.",
+      "3. Dùng usually/always/sometimes trong ít nhất 2 câu.",
+      "4. Đọc đoạn nghe và trả lời: What does Nam usually do?",
+      "5. Kiểm tra lại -s với he/she/it trong câu của em."
+    ],
+    "answers": [
+      "1 live",
+      "2 work",
+      "3 study",
+      "4 play",
+      "5 eat",
+      "6 watch",
+      "7 read",
+      "8 mẫu: I live in Bắc Ninh. I study English every day."
+    ],
+    "recall": "Nói nhanh: I live, You work, We study, They play."
+  },
+  {
+    "day": 5,
     "week": 1,
     "title": "Câu hỏi Present Simple",
     "aim": "Đặt câu hỏi Wh- với do/does trong Present Simple.",
@@ -528,6 +437,94 @@
     "recall": "Hỏi phụ huynh 2 câu Wh-: What do you...? Where do you...?"
   },
   {
+    "day": 6,
+    "week": 1,
+    "title": "Ôn nhanh He/She/It + -s",
+    "aim": "Ôn 15 phút quy tắc -s/-es (đã học Tháng 1 ngày 30), không học thêm quy tắc mới.",
+    "rule": "He / She / It + động từ (V-s). Quy tắc: thêm -s (play → plays). Đuôi -s/-sh/-ch/-x/-o: thêm -es (watch → watches, go → goes). Đuôi -y (có nguyên âm trước): đổi y→ies (study → studies).",
+    "words": [
+      {
+        "en": "goes",
+        "vi": "đi (he/she/it)"
+      },
+      {
+        "en": "studies",
+        "vi": "học (he/she/it)"
+      },
+      {
+        "en": "watches",
+        "vi": "xem (he/she/it)"
+      },
+      {
+        "en": "likes",
+        "vi": "thích (he/she/it)"
+      },
+      {
+        "en": "plays",
+        "vi": "chơi (he/she/it)"
+      },
+      {
+        "en": "works",
+        "vi": "làm việc (he/she/it)"
+      },
+      {
+        "en": "teaches",
+        "vi": "dạy (he/she/it)"
+      }
+    ],
+    "listen": [
+      {
+        "en": "He goes to school.",
+        "vi": "Anh ấy đi học."
+      },
+      {
+        "en": "She studies English.",
+        "vi": "Cô ấy học tiếng Anh."
+      },
+      {
+        "en": "It rains a lot.",
+        "vi": "Trời mưa nhiều."
+      },
+      {
+        "en": "My teacher teaches English.",
+        "vi": "Cô giáo dạy tiếng Anh."
+      },
+      {
+        "en": "He watches TV at night.",
+        "vi": "Anh ấy xem TV buổi tối."
+      },
+      {
+        "en": "She likes music.",
+        "vi": "Cô ấy thích âm nhạc."
+      }
+    ],
+    "copy": [
+      "Viết bảng: play→plays, go→goes, study→studies, watch→watches.",
+      "Chép 6 câu nghe."
+    ],
+    "exercise": [
+      "1. He ___ to school. (go)",
+      "2. She ___ English. (study)",
+      "3. My teacher ___ math. (teach)",
+      "4. He ___ TV at night. (watch)",
+      "5. She ___ music. (like)",
+      "6. It often ___ in summer. (rain)",
+      "7. He ___ football on Sunday. (play)",
+      "8. Viết 2 câu: She studies... / He plays..."
+    ],
+    "answers": [
+      "1 goes",
+      "2 studies",
+      "3 teaches",
+      "4 watches",
+      "5 likes",
+      "6 rains",
+      "7 plays",
+      "8 mẫu: She studies English. He plays football."
+    ],
+    "recall": "Nói: He goes... She studies... He plays..."
+  },
+  {
     "day": 7,
     "week": 1,
     "title": "Kiểm tra tuần 1 — Present Simple",
@@ -535,7 +532,7 @@
     "rule": "5 phút cuối mới đối đáp án. Câu sai: chép lại câu đúng 2 lần. Mục tiêu: ≥ 14/20 ý.",
     "words": [
       {
-        "en": "Ôn ngày 1–6",
+        "en": "Ôn ngày 1–6 + Tháng 1 d29–30",
         "vi": "không học từ mới"
       }
     ],

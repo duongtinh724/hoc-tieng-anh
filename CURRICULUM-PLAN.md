@@ -113,21 +113,24 @@ Mỗi tuần đủ 7 ngày. **Chủ nhật:** ôn và kiểm tra, không học k
 
 ### Giai đoạn 2 — Các thì quan trọng
 
-09/11/2026 – 20/12/2026 · Tuần 5–10
+11/11/2026 – 22/12/2026 · Tuần 5–10
+
+> **Lùi 2 ngày so với lịch cũ:** Thứ 2–3 tuần 5 đã học ở **Tháng 1 (ngày 29–30)**. **Tháng 2 ngày 1** (Global 31) bắt đầu từ **Thứ 4** trong bảng tuần 5.
 
 #### Tuần 5 · 09/11–15/11 — Hiện tại đơn
 
-| Ngày | Nội dung |
-|------|----------|
-| Thứ 2 | Cấu trúc câu khẳng định |
-| Thứ 3 | Thêm -s/-es với he, she, it |
-| Thứ 4 | Câu phủ định với do/does |
-| Thứ 5 | Câu hỏi với do/does |
-| Thứ 6 | Trạng từ tần suất và vị trí của chúng |
-| Thứ 7 | Đọc và viết về thói quen hằng ngày |
-| Chủ nhật | Kiểm tra hiện tại đơn |
+| Ngày | Nội dung | App |
+|------|----------|-----|
+| Thứ 2 | Cấu trúc câu khẳng định | Tháng 1 · ngày 29 |
+| Thứ 3 | Thêm -s/-es với he, she, it | Tháng 1 · ngày 30 |
+| Thứ 4 | Câu phủ định với do/does | Tháng 2 · ngày 1 |
+| Thứ 5 | Câu hỏi với do/does | Tháng 2 · ngày 2 |
+| Thứ 6 | Trạng từ tần suất và vị trí của chúng | Tháng 2 · ngày 3 |
+| Thứ 7 | Đọc và viết về thói quen hằng ngày | Tháng 2 · ngày 4 |
+| *(bổ sung)* | Câu hỏi Wh- với do/does; ôn nhanh -s | Tháng 2 · ngày 5–6 |
+| Chủ nhật | Kiểm tra hiện tại đơn | Tháng 2 · ngày 7 |
 
-#### Tuần 6 · 16/11–22/11 — Hiện tại tiếp diễn
+#### Tuần 6 · 18/11–24/11 — Hiện tại tiếp diễn
 
 | Ngày | Nội dung |
 |------|----------|
@@ -139,7 +142,7 @@ Mỗi tuần đủ 7 ngày. **Chủ nhật:** ôn và kiểm tra, không học k
 | Thứ 7 | Mô tả hoạt động trong tranh |
 | Chủ nhật | Kiểm tra hai thì hiện tại |
 
-#### Tuần 7 · 23/11–29/11 — Quá khứ đơn
+#### Tuần 7 · 25/11–01/12 — Quá khứ đơn
 
 | Ngày | Nội dung |
 |------|----------|
@@ -151,7 +154,7 @@ Mỗi tuần đủ 7 ngày. **Chủ nhật:** ôn và kiểm tra, không học k
 | Thứ 7 | Viết về ngày hôm qua hoặc cuối tuần trước |
 | Chủ nhật | Kiểm tra quá khứ đơn |
 
-#### Tuần 8 · 30/11–06/12 — Tương lai
+#### Tuần 8 · 02/12–08/12 — Tương lai
 
 | Ngày | Nội dung |
 |------|----------|
@@ -163,7 +166,7 @@ Mỗi tuần đủ 7 ngày. **Chủ nhật:** ôn và kiểm tra, không học k
 | Thứ 7 | Viết về kế hoạch cuối tuần |
 | Chủ nhật | Kiểm tra các thì đã học |
 
-#### Tuần 9 · 07/12–13/12 — Củng cố các thì
+#### Tuần 9 · 09/12–15/12 — Củng cố các thì
 
 | Ngày | Nội dung |
 |------|----------|
@@ -175,7 +178,7 @@ Mỗi tuần đủ 7 ngày. **Chủ nhật:** ôn và kiểm tra, không học k
 | Thứ 7 | Bài tập trộn các thì |
 | Chủ nhật | Kiểm tra tổng hợp và phân loại lỗi sai |
 
-#### Tuần 10 · 14/12–20/12 — Động từ và cấu trúc câu hỏi
+#### Tuần 10 · 16/12–22/12 — Động từ và cấu trúc câu hỏi
 
 | Ngày | Nội dung |
 |------|----------|

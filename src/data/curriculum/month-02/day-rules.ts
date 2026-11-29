@@ -3,33 +3,33 @@ import { splitRuleSegments } from "@/lib/format-rule";
 
 export const DAY_RULES: Record<number, RuleItem[]> = {
   1: [
-    { text: "Present Simple = thói quen, sự thật, lịch trình.", example: "I study every day." },
-    { text: "Dấu hiệu: every day, always, usually, sometimes.", example: "She usually reads books." },
+    { text: "I/You/We/They + don't + động từ (V).", example: "I don't like coffee." },
+    { text: "He/She/It + doesn't + động từ (V).", example: "She doesn't play games." },
+    { text: "Đã học khẳng định và -s ở Tháng 1 ngày 29–30.", example: "She studies. / She doesn't study." },
   ],
   2: [
-    { text: "I / You / We / They + động từ (V) nguyên mẫu.", example: "I study. They play." },
-    { text: "Không thêm -s với 4 đại từ (Pron) này.", example: "We live in Bắc Ninh." },
-  ],
-  3: [
-    { text: "He / She / It + động từ (V-s).", example: "He goes. She studies." },
-    { text: "Quy tắc -es: watch → watches, go → goes.", example: "She watches TV." },
-    { text: "study → studies (-y đổi thành -ies).", example: "He studies English." },
-  ],
-  4: [
     { text: "Do + I/you/we/they + động từ (V).", example: "Do you study?" },
     { text: "Does + he/she/it + động từ (V) (không thêm -s).", example: "Does she like music?" },
   ],
-  5: [
-    { text: "I/You/We/They + don't + động từ (V).", example: "I don't like coffee." },
-    { text: "He/She/It + doesn't + động từ (V).", example: "She doesn't play games." },
+  3: [
+    { text: "Trạng từ tần suất trước động từ thường.", example: "I usually study." },
+    { text: "always, usually, sometimes, never.", example: "She never eats meat." },
   ],
-  6: [
+  4: [
+    { text: "Viết 4–6 câu về thói quen (PS).", example: "I usually get up at 6." },
+    { text: "Dùng khẳng định, phủ định, trạng từ tần suất.", example: "I don't watch TV much." },
+  ],
+  5: [
     { text: "Wh- + do/does + chủ ngữ (S) + động từ (V)?", example: "What do you study?" },
     { text: "Where does she live?", example: "She lives in Bắc Ninh." },
   ],
+  6: [
+    { text: "He / She / It + động từ (V-s) — ôn nhanh.", example: "He goes. She studies." },
+    { text: "watch → watches, study → studies.", example: "She watches TV." },
+  ],
   7: [
     { text: "Kiểm tra Present Simple — không mở vở.", example: "≥ 14/20 ý để sang tuần 2." },
-    { text: "Sai nhiều → ôn ngày 3, 4, 5.", example: "Chép lại câu đúng 2 lần." },
+    { text: "Sai nhiều → ôn Tháng 1 d29–30 và ngày 1–5.", example: "Chép lại câu đúng 2 lần." },
   ],
   8: [
     { text: "Present Continuous = am/is/are + động từ (V-ing).", example: "I am studying now." },
