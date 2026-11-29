@@ -3,7 +3,7 @@ import { createPracticeMeta } from "@/data/practice/shared";
 import type { PracticeLesson } from "@/types/practice";
 
 export const practiceDay02: PracticeLesson = {
-  meta: { ...createPracticeMeta(2, "Do / Does — câu hỏi Yes/No", 2), totalScreens: 9 },
+  meta: { ...createPracticeMeta(2, "Do / Does — câu hỏi Yes/No", 2), totalScreens: 8 },
   hints: {
     rules: getRulesForDay(2, ""),
     vocabulary: [
@@ -90,62 +90,10 @@ export const practiceDay02: PracticeLesson = {
       ],
     },
     {
-      type: "sentence-drag",
-      title: "Fill in Do or Does.\nĐiền Do hoặc Does.",
-      instruction: "Drag do or does into the blank at the start of the question.\nKéo do hoặc does vào chỗ trống đầu câu hỏi.",
-      wordBank: [
-        { id: "s-do", label: "Do" },
-        { id: "s-does", label: "Does" },
-      ],
-      sentences: [
-        {
-          id: "sent-1",
-          parts: [
-            { kind: "blank", id: "sd1", correctWordId: "s-do", width: "sm" },
-            { kind: "text", value: " you study English?" },
-          ],
-        },
-        {
-          id: "sent-2",
-          parts: [
-            { kind: "blank", id: "sd2", correctWordId: "s-does", width: "sm" },
-            { kind: "text", value: " she like music?" },
-          ],
-        },
-        {
-          id: "sent-3",
-          parts: [
-            { kind: "blank", id: "sd3", correctWordId: "s-do", width: "sm" },
-            { kind: "text", value: " they play football?" },
-          ],
-        },
-        {
-          id: "sent-4",
-          parts: [
-            { kind: "blank", id: "sd4", correctWordId: "s-does", width: "sm" },
-            { kind: "text", value: " he go to school?" },
-          ],
-        },
-        {
-          id: "sent-5",
-          parts: [
-            { kind: "blank", id: "sd5", correctWordId: "s-do", width: "sm" },
-            { kind: "text", value: " you need help?" },
-          ],
-        },
-        {
-          id: "sent-6",
-          parts: [
-            { kind: "blank", id: "sd6", correctWordId: "s-does", width: "sm" },
-            { kind: "text", value: " she understand the lesson?" },
-          ],
-        },
-      ],
-    },
-    {
       type: "dropdown",
       title: "Choose Do or Does.\nChọn Do hoặc Does.",
-      instruction: "Complete the Present Simple question.\nHoàn thành câu hỏi Present Simple.",
+      instruction:
+        "Choose Do or Does for each question.\nChọn Do hoặc Does cho từng câu hỏi.",
       questions: [
         {
           id: "q1",

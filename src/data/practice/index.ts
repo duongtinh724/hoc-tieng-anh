@@ -36,6 +36,7 @@ import { practiceDay05 as practiceDay05M02 } from "@/data/practice/month-02/day-
 import { practiceDay06 as practiceDay06M02 } from "@/data/practice/month-02/day-06";
 import { practiceDay07 as practiceDay07M02 } from "@/data/practice/month-02/day-07";
 import type { PracticeLesson } from "@/types/practice";
+import { normalizePracticeScreen } from "@/lib/practice/normalize-practice-screen";
 
 const PRACTICE_LESSONS: Record<string, PracticeLesson> = {
   "1-1": practiceDay01M01,
@@ -81,7 +82,12 @@ export function getPracticeLesson(
   month: number,
   day: number,
 ): PracticeLesson | null {
-  return PRACTICE_LESSONS[`${month}-${day}`] ?? null;
+  const lesson = PRACTICE_LESSONS[`${month}-${day}`] ?? null;
+  if (!lesson) return null;
+  return {
+    ...lesson,
+    screens: lesson.screens.map(normalizePracticeScreen),
+  };
 }
 
 export function hasPracticeLesson(month: number, day: number): boolean {

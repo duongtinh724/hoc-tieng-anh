@@ -3,7 +3,7 @@ import { createPracticeMeta } from "@/data/practice/shared";
 import type { PracticeLesson } from "@/types/practice";
 
 export const practiceDay01: PracticeLesson = {
-  meta: { ...createPracticeMeta(1, "Don't / Doesn't", 2), totalScreens: 9 },
+  meta: { ...createPracticeMeta(1, "Don't / Doesn't", 2), totalScreens: 8 },
   hints: {
     rules: getRulesForDay(1, ""),
     vocabulary: [
@@ -90,68 +90,10 @@ export const practiceDay01: PracticeLesson = {
       ],
     },
     {
-      type: "sentence-drag",
-      title: "Fill in don't or doesn't.\nĐiền don't hoặc doesn't.",
-      instruction: "Drag don't or doesn't into the blank.\nKéo don't hoặc doesn't vào chỗ trống.",
-      wordBank: [
-        { id: "s-dont", label: "don't" },
-        { id: "s-doesnt", label: "doesn't" },
-      ],
-      sentences: [
-        {
-          id: "sent-1",
-          parts: [
-            { kind: "text", value: "I " },
-            { kind: "blank", id: "sd1", correctWordId: "s-dont", width: "sm" },
-            { kind: "text", value: " like coffee." },
-          ],
-        },
-        {
-          id: "sent-2",
-          parts: [
-            { kind: "text", value: "She " },
-            { kind: "blank", id: "sd2", correctWordId: "s-doesnt", width: "sm" },
-            { kind: "text", value: " play games." },
-          ],
-        },
-        {
-          id: "sent-3",
-          parts: [
-            { kind: "text", value: "We " },
-            { kind: "blank", id: "sd3", correctWordId: "s-dont", width: "sm" },
-            { kind: "text", value: " watch TV much." },
-          ],
-        },
-        {
-          id: "sent-4",
-          parts: [
-            { kind: "text", value: "He " },
-            { kind: "blank", id: "sd4", correctWordId: "s-doesnt", width: "sm" },
-            { kind: "text", value: " eat meat." },
-          ],
-        },
-        {
-          id: "sent-5",
-          parts: [
-            { kind: "text", value: "They " },
-            { kind: "blank", id: "sd5", correctWordId: "s-dont", width: "sm" },
-            { kind: "text", value: " study on Sunday." },
-          ],
-        },
-        {
-          id: "sent-6",
-          parts: [
-            { kind: "text", value: "Nam " },
-            { kind: "blank", id: "sd6", correctWordId: "s-doesnt", width: "sm" },
-            { kind: "text", value: " go to bed late." },
-          ],
-        },
-      ],
-    },
-    {
       type: "dropdown",
       title: "Choose don't or doesn't.\nChọn don't hoặc doesn't.",
-      instruction: "Complete the negative Present Simple sentence.\nHoàn thành câu phủ định Present Simple.",
+      instruction:
+        "Choose don't or doesn't in each sentence.\nChọn don't hoặc doesn't trong từng câu.",
       questions: [
         {
           id: "q1",
@@ -233,16 +175,17 @@ export const practiceDay01: PracticeLesson = {
       type: "reorder",
       title: "Order the dialogue.\nSắp xếp hội thoại.",
       instruction:
-        "Put the negative lines in order. Nam and Lan are talking.\nSắp xếp các câu phủ định theo đúng thứ tự hội thoại giữa Nam và Lan.",
+        "Put the lines in order. Nam and Lan are chatting after school about drinks and habits.\nSắp xếp các câu theo đúng thứ tự — hai bạn vừa tan học, nói chuyện về đồ uống và thói quen.",
       fixedFirst: true,
       lines: [
-        { id: "r1", text: "Nam: I don't like coffee." },
-        { id: "r2", text: "Lan: She doesn't play games." },
-        { id: "r3", text: "Nam: We don't watch TV much." },
-        { id: "r4", text: "Lan: He doesn't eat meat." },
-        { id: "r5", text: "Nam: I never go to bed late." },
+        { id: "r1", text: "Lan: Hey Nam, do you like coffee?" },
+        { id: "r2", text: "Nam: No, I don't. I prefer tea." },
+        { id: "r3", text: "Lan: Me neither. I don't drink coffee in the morning." },
+        { id: "r4", text: "Nam: Does your sister play games on her phone?" },
+        { id: "r5", text: "Lan: No, she doesn't. She studies every evening." },
+        { id: "r6", text: "Nam: We don't watch TV much at my house, either." },
       ],
-      correctOrder: ["r1", "r2", "r3", "r4", "r5"],
+      correctOrder: ["r1", "r2", "r3", "r4", "r5", "r6"],
     },
     {
       type: "reading-fill",
