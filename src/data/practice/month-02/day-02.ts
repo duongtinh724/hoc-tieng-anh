@@ -16,9 +16,9 @@ export const practiceDay02: PracticeLesson = {
       { en: "understand", vi: "hiểu" },
     ],
     grammarNotes: [
-      "Do + I/you/we/they + động từ (V).",
-      "Does + he/she/it + động từ (V) (không thêm -s).",
-      "Do you study? · Does she like music?",
+      "Do → I, you, we, they · Does → he, she, it.",
+      "Câu hỏi: Do/Does + S + V (nguyên mẫu)? — Sau Does không thêm -s.",
+      "Trả lời ngắn: Yes, I do. / No, he doesn't.",
     ],
   },
   screens: [

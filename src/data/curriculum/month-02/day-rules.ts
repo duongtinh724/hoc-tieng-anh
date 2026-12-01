@@ -8,8 +8,57 @@ export const DAY_RULES: Record<number, RuleItem[]> = {
     { text: "Đã học khẳng định và -s ở Tháng 1 ngày 29–30.", example: "She studies. / She doesn't study." },
   ],
   2: [
-    { text: "Do + I/you/we/they + động từ (V).", example: "Do you study?" },
-    { text: "Does + he/she/it + động từ (V) (không thêm -s).", example: "Does she like music?" },
+    {
+      text: "Ôn tập: Do / Does với từng nhóm chủ ngữ (trợ động từ Present Simple)",
+      example: "Do you study English?",
+      exampleVi: "Bạn có học tiếng Anh không?",
+      detail:
+        "Trong thì hiện tại đơn (Present Simple), Do và Does đứng đầu câu hỏi Yes/No — không phải động từ chính.",
+      table: {
+        headers: ["Chủ ngữ", "Trợ động từ"],
+        rows: [
+          ["I", "Do"],
+          ["You", "Do"],
+          ["We", "Do"],
+          ["They", "Do"],
+          ["He", "Does"],
+          ["She", "Does"],
+          ["It", "Does"],
+        ],
+      },
+      note: "Ghi nhớ:\nDo đi với I, You, We, They.\nDoes đi với He, She, It.",
+    },
+    {
+      text: "Câu hỏi Yes/No\nDo / Does + chủ ngữ (S) + động từ (V) nguyên mẫu?",
+      example: "Does she like music?",
+      exampleVi: "Cô ấy có thích nhạc không?",
+      detail:
+        "Đưa Do hoặc Does lên **trước** chủ ngữ (S).\nSau Does, động từ (V) **không** thêm -s (Does she like…, không likes).",
+      examples: [
+        { en: "Do you study English?", vi: "Bạn có học tiếng Anh không?" },
+        { en: "Do they play football?", vi: "Họ có chơi bóng không?" },
+        { en: "Does he go to school?", vi: "Anh ấy có đi học không?" },
+        { en: "Does she understand the lesson?", vi: "Cô ấy có hiểu bài không?" },
+      ],
+      note: "Sai: Does she likes music? → Đúng: Does she like music?",
+    },
+    {
+      text: "Cách trả lời Yes/No — trả lời ngắn",
+      example: "Yes, I do. / No, I don't.",
+      exampleVi: "Vâng, có. / Không, không.",
+      detail:
+        "Trả lời ngắn: lặp lại chủ ngữ (S) trong câu hỏi + do/does hoặc don't/doesn't.\nKhông trả lời dài bằng câu đầy đủ nếu bài chỉ yêu cầu Yes/No ngắn.",
+      table: {
+        headers: ["Câu hỏi", "Trả lời Yes", "Trả lời No"],
+        rows: [
+          ["Do you like tea?", "Yes, I do.", "No, I don't."],
+          ["Do they play football?", "Yes, they do.", "No, they don't."],
+          ["Does he work here?", "Yes, he does.", "No, he doesn't."],
+          ["Does she cook?", "Yes, she does.", "No, she doesn't."],
+        ],
+      },
+      note: "Mẹo nhớ:\nDo → do / don't.\nDoes → does / doesn't.",
+    },
   ],
   3: [
     { text: "Trạng từ tần suất trước động từ thường.", example: "I usually study." },
