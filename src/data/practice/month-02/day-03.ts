@@ -7,18 +7,16 @@ export const practiceDay03: PracticeLesson = {
   hints: {
     rules: getRulesForDay(3, ""),
     vocabulary: [
+      { en: "always", vi: "luôn luôn (100%)" },
+      { en: "usually", vi: "thường xuyên (80%)" },
+      { en: "sometimes", vi: "thỉnh thoảng (50%)" },
+      { en: "never", vi: "không bao giờ (0%)" },
       { en: "every day", vi: "mỗi ngày" },
-      { en: "always", vi: "luôn luôn" },
-      { en: "usually", vi: "thường" },
-      { en: "sometimes", vi: "đôi khi" },
-      { en: "often", vi: "thường xuyên" },
-      { en: "habit", vi: "thói quen" },
-      { en: "routine", vi: "thói quen hàng ngày" },
     ],
     grammarNotes: [
-      "Trạng từ tần suất trước động từ thường (I usually study).",
-      "always, usually, often, sometimes, never, every day.",
-      "She usually goes (không usually go).",
+      "Động từ thường: I always study. / She usually goes.",
+      "To be: I am always busy. / She is usually happy.",
+      "Mẹo: V thường → trạng từ trước · am/is/are → trạng từ sau.",
     ],
   },
   screens: [
@@ -92,17 +90,19 @@ export const practiceDay03: PracticeLesson = {
     {
       type: "sentence-drag",
       title: "Fill in the frequency word.\nĐiền tần suất.",
-      instruction: "Drag a frequency phrase into the Present Simple sentence.\nKéo cụm tần suất vào chỗ trống trong câu Present Simple.",
+      instruction:
+        "Read the level (%) under each sentence, then drag the matching word.\nĐọc mức độ % dưới mỗi câu, rồi kéo từ đúng vào chỗ trống.",
       wordBank: [
         { id: "s-every", label: "every day" },
-        { id: "s-usually", label: "usually" },
-        { id: "s-sometimes", label: "sometimes" },
-        { id: "s-often", label: "often" },
         { id: "s-always", label: "always" },
+        { id: "s-usually", label: "usually" },
+        { id: "s-often", label: "often" },
+        { id: "s-sometimes", label: "sometimes" },
       ],
       sentences: [
         {
           id: "sent-1",
+          hint: "Mức độ: mỗi ngày (lặp 100%)",
           parts: [
             { kind: "text", value: "I study English " },
             { kind: "blank", id: "sd1", correctWordId: "s-every", width: "md" },
@@ -111,14 +111,16 @@ export const practiceDay03: PracticeLesson = {
         },
         {
           id: "sent-2",
+          hint: "Mức độ: 100%",
           parts: [
-            { kind: "text", value: "I " },
-            { kind: "blank", id: "sd2", correctWordId: "s-usually", width: "md" },
-            { kind: "text", value: " get up at 6." },
+            { kind: "text", value: "Nam " },
+            { kind: "blank", id: "sd2", correctWordId: "s-always", width: "md" },
+            { kind: "text", value: " studies hard." },
           ],
         },
         {
           id: "sent-3",
+          hint: "Mức độ: 50%",
           parts: [
             { kind: "text", value: "She " },
             { kind: "blank", id: "sd3", correctWordId: "s-sometimes", width: "md" },
@@ -127,6 +129,7 @@ export const practiceDay03: PracticeLesson = {
         },
         {
           id: "sent-4",
+          hint: "Mức độ: ~65%",
           parts: [
             { kind: "text", value: "They play football " },
             { kind: "blank", id: "sd4", correctWordId: "s-often", width: "md" },
@@ -135,18 +138,20 @@ export const practiceDay03: PracticeLesson = {
         },
         {
           id: "sent-5",
+          hint: "Mức độ: 80%",
           parts: [
-            { kind: "text", value: "Nam " },
-            { kind: "blank", id: "sd5", correctWordId: "s-always", width: "md" },
-            { kind: "text", value: " studies hard." },
+            { kind: "text", value: "I " },
+            { kind: "blank", id: "sd5", correctWordId: "s-usually", width: "md" },
+            { kind: "text", value: " get up at 6." },
           ],
         },
       ],
     },
     {
       type: "dropdown",
-      title: "Choose the correct word.\nChọn đúng trong câu.",
-      instruction: "Complete the Present Simple sentence.\nHoàn thành câu Present Simple.",
+      title: "Choose the frequency word.\nChọn trạng từ tần suất.",
+      instruction:
+        "Pick always / usually / sometimes / never, every day, or the correct verb form after the adverb.\nChọn trạng từ tần suất hoặc động từ đúng (sau trạng từ với he/she).",
       questions: [
         {
           id: "q1",
@@ -168,18 +173,18 @@ export const practiceDay03: PracticeLesson = {
         {
           id: "q2",
           parts: [
-            { kind: "text", value: "School " },
+            { kind: "text", value: "I " },
             {
               kind: "select",
               id: "q2a",
               options: [
-                { id: "q2a-starts", label: "starts" },
-                { id: "q2a-start", label: "start" },
-                { id: "q2a-starting", label: "starting" },
+                { id: "q2a-always", label: "always" },
+                { id: "q2a-usual", label: "usual" },
+                { id: "q2a-all", label: "all" },
               ],
-              correctOptionId: "q2a-starts",
+              correctOptionId: "q2a-always",
             },
-            { kind: "text", value: " at 7 a.m." },
+            { kind: "text", value: " drink coffee in the morning." },
           ],
         },
         {
@@ -202,42 +207,150 @@ export const practiceDay03: PracticeLesson = {
         {
           id: "q4",
           parts: [
-            { kind: "text", value: "They " },
+            { kind: "text", value: "She " },
             {
               kind: "select",
               id: "q4a",
               options: [
-                { id: "q4a-play", label: "play" },
-                { id: "q4a-plays", label: "plays" },
-                { id: "q4a-playing", label: "playing" },
+                { id: "q4a-sometimes", label: "sometimes" },
+                { id: "q4a-sometime", label: "sometime" },
+                { id: "q4a-some", label: "some" },
               ],
-              correctOptionId: "q4a-play",
+              correctOptionId: "q4a-sometimes",
             },
-            { kind: "text", value: " football on Sunday." },
+            { kind: "text", value: " reads books after school." },
           ],
         },
-        { id: "q5", parts: [{ kind: "text", value: "I " }, { kind: "select", id: "q5a", correctOptionId: "q5-ok", options: [{ id: "q5-ok", label: "get up" }, { id: "q5-no", label: "getting up" }, { id: "q5-no2", label: "got up" }] }, { kind: "text", value: " at 6 every day." }] },
-        { id: "q6", parts: [{ kind: "text", value: "The sun " }, { kind: "select", id: "q6a", correctOptionId: "q6-ok", options: [{ id: "q6-ok", label: "rises" }, { id: "q6-no", label: "rise" }, { id: "q6-no2", label: "rising" }] }, { kind: "text", value: " in the east." }] },
-        { id: "q7", parts: [{ kind: "text", value: "We " }, { kind: "select", id: "q7a", correctOptionId: "q7-ok", options: [{ id: "q7-ok", label: "have" }, { id: "q7-no", label: "has" }, { id: "q7-no2", label: "having" }] }, { kind: "text", value: " breakfast at 6:30." }] },
-        { id: "q8", parts: [{ kind: "text", value: "She " }, { kind: "select", id: "q8a", correctOptionId: "q8-ok", options: [{ id: "q8-ok", label: "goes" }, { id: "q8-no", label: "go" }, { id: "q8-no2", label: "going" }] }, { kind: "text", value: " to school every morning." }] },
-        { id: "q9", parts: [{ kind: "text", value: "They " }, { kind: "select", id: "q9a", correctOptionId: "q9-ok", options: [{ id: "q9-ok", label: "don't" }, { id: "q9-no", label: "doesn't" }, { id: "q9-no2", label: "didn't" }] }, { kind: "text", value: " play games on Monday." }] },
-        { id: "q10", parts: [{ kind: "text", value: "She " }, { kind: "select", id: "q10a", correctOptionId: "q10-ok", options: [{ id: "q10-ok", label: "sometimes" }, { id: "q10-no", label: "sometime" }, { id: "q10-no2", label: "some time" }] }, { kind: "text", value: " reads books after school." }] },
+        {
+          id: "q5",
+          parts: [
+            { kind: "text", value: "She " },
+            {
+              kind: "select",
+              id: "q5a",
+              options: [
+                { id: "q5a-never", label: "never" },
+                { id: "q5a-not", label: "not" },
+                { id: "q5a-no", label: "no" },
+              ],
+              correctOptionId: "q5a-never",
+            },
+            { kind: "text", value: " drinks coffee." },
+          ],
+        },
+        {
+          id: "q6",
+          parts: [
+            { kind: "text", value: "She is " },
+            {
+              kind: "select",
+              id: "q6a",
+              options: [
+                { id: "q6a-usually", label: "usually" },
+                { id: "q6a-usual", label: "usual" },
+                { id: "q6a-use", label: "use" },
+              ],
+              correctOptionId: "q6a-usually",
+            },
+            { kind: "text", value: " happy." },
+          ],
+        },
+        {
+          id: "q7",
+          parts: [
+            { kind: "text", value: "I am " },
+            {
+              kind: "select",
+              id: "q7a",
+              options: [
+                { id: "q7a-always", label: "always" },
+                { id: "q7a-all", label: "all" },
+                { id: "q7a-also", label: "also" },
+              ],
+              correctOptionId: "q7a-always",
+            },
+            { kind: "text", value: " busy on Monday." },
+          ],
+        },
+        {
+          id: "q8",
+          parts: [
+            { kind: "text", value: "They are " },
+            {
+              kind: "select",
+              id: "q8a",
+              options: [
+                { id: "q8a-sometimes", label: "sometimes" },
+                { id: "q8a-sometime", label: "sometime" },
+                { id: "q8a-some", label: "some" },
+              ],
+              correctOptionId: "q8a-sometimes",
+            },
+            { kind: "text", value: " late." },
+          ],
+        },
+        {
+          id: "q9",
+          parts: [
+            { kind: "text", value: "He is " },
+            {
+              kind: "select",
+              id: "q9a",
+              options: [
+                { id: "q9a-never", label: "never" },
+                { id: "q9a-not", label: "not" },
+                { id: "q9a-no", label: "no" },
+              ],
+              correctOptionId: "q9a-never",
+            },
+            { kind: "text", value: " tired after school." },
+          ],
+        },
+        {
+          id: "q10",
+          parts: [
+            { kind: "text", value: "Nam " },
+            {
+              kind: "select",
+              id: "q10a",
+              options: [
+                { id: "q10a-always", label: "always" },
+                { id: "q10a-usually", label: "usually" },
+                { id: "q10a-sometimes", label: "sometimes" },
+              ],
+              correctOptionId: "q10a-always",
+            },
+            { kind: "text", value: " " },
+            {
+              kind: "select",
+              id: "q10b",
+              options: [
+                { id: "q10b-studies", label: "studies" },
+                { id: "q10b-study", label: "study" },
+                { id: "q10b-studying", label: "studying" },
+              ],
+              correctOptionId: "q10b-studies",
+            },
+            { kind: "text", value: " hard." },
+          ],
+        },
       ],
     },
     {
       type: "reorder",
       title: "Order the dialogue.\nSắp xếp hội thoại.",
       instruction:
-        "Put the lines in order. Nam and Lan talk about daily habits.\nSắp xếp các câu theo đúng thứ tự hội thoại về thói quen hàng ngày của Nam và Lan.",
+        "Put the lines in order. Nam and Lan talk after school about habits and frequency words (always, usually, sometimes, never).\nSắp xếp các câu — hai bạn nói chuyện sau giờ học về thói quen và trạng từ tần suất.",
       fixedFirst: true,
       lines: [
-        { id: "r1", text: "Nam: I study English every day." },
-        { id: "r2", text: "Lan: I usually get up at 6." },
-        { id: "r3", text: "Nam: School starts at 7 a.m." },
-        { id: "r4", text: "Lan: She sometimes reads books." },
-        { id: "r5", text: "Nam: They play football on Sunday." },
+        { id: "r1", text: "Lan: Hi Nam! Do you study English every day?" },
+        { id: "r2", text: "Nam: Yes, I always study for half an hour after school." },
+        { id: "r3", text: "Lan: I usually get up at 6. What time do you get up?" },
+        { id: "r4", text: "Nam: I usually get up at 6:30. I sometimes play badminton at weekends." },
+        { id: "r5", text: "Lan: My sister never drinks coffee. She is usually happy in the morning." },
+        { id: "r6", text: "Nam: I am never late for class. I always walk to school with my friends." },
       ],
-      correctOrder: ["r1", "r2", "r3", "r4", "r5"],
+      correctOrder: ["r1", "r2", "r3", "r4", "r5", "r6"],
     },
     {
       type: "reading-fill",

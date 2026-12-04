@@ -40,8 +40,10 @@ export function DropdownExercise({ config, state, onSelect }: DropdownExercisePr
                     return (
                       <span key={part.id} className="practice-inline-field">
                         <Select
+                          className="practice-dropdown-select"
                           placeholder="..."
-                          style={{ minWidth: 96 }}
+                          popupMatchSelectWidth={false}
+                          style={{ minWidth: 192 }}
                           value={value || undefined}
                           status={selectStatus(itemState)}
                           disabled={itemState === "locked"}

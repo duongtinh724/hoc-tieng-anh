@@ -179,209 +179,201 @@
     "day": 3,
     "week": 1,
     "title": "Trạng từ tần suất",
-    "aim": "Dùng always, usually, sometimes, never và đặt đúng vị trí trong câu Present Simple.",
-    "rule": "Trạng từ tần suất (always, usually, often, sometimes, never) thường đứng TRƯỚC động từ thường hoặc SAU to be. Ví dụ: I usually study. She is always happy. Không dùng với -s hai lần: She usually goes (không usually go).",
+    "aim": "Sử dụng always, usually, sometimes, never (100% → 0%).\nĐặt trạng từ trước động từ thường: I always study.\nĐặt trạng từ sau am / is / are: She is usually happy.\nHe/She + usually + goes (một lần -s, không usually go).",
+    "rule": "always · usually · sometimes · never. Động từ thường: S + trạng từ + V. To be: S + am/is/are + trạng từ. Ví dụ: I always study. She is usually happy. She usually goes.",
     "words": [
       {
-        "en": "every day",
-        "vi": "mỗi ngày"
-      },
-      {
         "en": "always",
-        "vi": "luôn luôn"
+        "vi": "luôn luôn (100%)"
       },
       {
         "en": "usually",
-        "vi": "thường"
+        "vi": "thường xuyên (80%)"
       },
       {
         "en": "sometimes",
-        "vi": "đôi khi"
+        "vi": "thỉnh thoảng (50%)"
       },
       {
-        "en": "often",
-        "vi": "thường xuyên"
+        "en": "never",
+        "vi": "không bao giờ (0%)"
       },
       {
-        "en": "habit",
-        "vi": "thói quen"
-      },
-      {
-        "en": "routine",
-        "vi": "thói quen hàng ngày"
+        "en": "every day",
+        "vi": "mỗi ngày (cụm thời gian, không phải trạng từ tần suất)"
       }
     ],
     "listen": [
       {
-        "en": "I study English every day.",
-        "vi": "Tôi học tiếng Anh mỗi ngày."
+        "en": "I always drink coffee in the morning.",
+        "vi": "Tôi luôn uống cà phê buổi sáng."
       },
       {
-        "en": "Nam is a student.",
-        "vi": "Nam là học sinh (sự thật)."
+        "en": "I usually study English every day.",
+        "vi": "Tôi thường học tiếng Anh mỗi ngày."
       },
       {
-        "en": "School starts at 7 a.m.",
-        "vi": "Trường bắt đầu lúc 7 giờ sáng."
+        "en": "I sometimes play badminton at weekends.",
+        "vi": "Tôi thỉnh thoảng chơi cầu lông vào cuối tuần."
       },
       {
-        "en": "I usually get up at 6.",
-        "vi": "Tôi thường dậy lúc 6 giờ."
+        "en": "She never drinks coffee.",
+        "vi": "Cô ấy không bao giờ uống cà phê."
       },
       {
-        "en": "She sometimes reads books.",
-        "vi": "Cô ấy đôi khi đọc sách."
+        "en": "She is usually happy.",
+        "vi": "Cô ấy thường vui."
       },
       {
-        "en": "They play football on Sunday.",
-        "vi": "Họ chơi bóng vào Chủ nhật."
+        "en": "He is never tired after school.",
+        "vi": "Anh ấy không bao giờ mệt sau giờ học."
       }
     ],
     "copy": [
-      "Viết bảng: Present Simple = thói quen / sự thật / lịch trình.",
-      "Chép 6 câu nghe. Gạch dưới every day, usually, sometimes."
+      "Viết bảng: always 100% · usually 80% · sometimes 50% · never 0%.",
+      "Chép 6 câu nghe. Gạch trạng từ tần suất và ghi: trước V hay sau am/is/are."
     ],
     "exercise": [
-      "1. I ___ English every day. (study)",
-      "2. School ___ at 7 a.m. (start)",
-      "3. Nam ___ a student. (be → dùng is, sự thật)",
-      "4. She ___ books sometimes. (read)",
-      "5. They ___ football on Sunday. (play)",
-      "6. I usually ___ up at 6. (get)",
-      "7. Dịch: Tôi học tiếng Anh mỗi ngày.",
-      "8. Dịch: Trường bắt đầu lúc 7 giờ sáng."
+      "1. I ___ drink coffee in the morning. (always)",
+      "2. I ___ study English after school. (usually)",
+      "3. I ___ play badminton at weekends. (sometimes)",
+      "4. She ___ drinks coffee. (never)",
+      "5. I ___ always busy on Monday. (am → to be)",
+      "6. She is ___ happy. (usually)",
+      "7. They are ___ late. (sometimes)",
+      "8. He is ___ tired. (never)"
     ],
     "answers": [
-      "1 study",
-      "2 starts",
-      "3 is",
-      "4 reads",
-      "5 play",
-      "6 get",
-      "7 I study English every day.",
-      "8 School starts at 7 a.m."
+      "1 always",
+      "2 usually",
+      "3 sometimes",
+      "4 never",
+      "5 am",
+      "6 usually",
+      "7 sometimes",
+      "8 never"
     ],
-    "recall": "Nói 3 câu về thói quen của Nam: I study... I usually... I sometimes..."
+    "recall": "Nói 3 câu về bản thân: một always, một usually, một never."
   },
   {
     "day": 4,
     "week": 1,
     "title": "Đọc và viết về thói quen",
-    "aim": "Viết 4–6 câu Present Simple về thói quen hàng ngày (không từ mới ngoài từ đã học).",
-    "rule": "Dùng câu khẳng định, phủ định và trạng từ tần suất. Mỗi câu 1 ý rõ. Gợi ý: every day, on Sunday, in the morning.",
+    "aim": "Đọc và chép bài mẫu Daily Routines (6 câu Present Simple).\nNhận câu khẳng định, phủ định và trạng từ tần suất (usually, always, sometimes, never).\nViết 4–6 câu về thói quen của em theo mẫu (có thể đổi đi làm → đi học).",
+    "rule": "Bài mẫu Daily Routines: khẳng định + usually/always/sometimes; phủ định I don't usually…; never + động từ. Mỗi câu một ý rõ.",
     "words": [
       {
-        "en": "live",
-        "vi": "sống"
+        "en": "wake up",
+        "vi": "thức dậy"
       },
       {
-        "en": "work",
-        "vi": "làm việc"
+        "en": "breakfast",
+        "vi": "bữa sáng"
       },
       {
-        "en": "play",
-        "vi": "chơi"
+        "en": "gym",
+        "vi": "phòng gym"
       },
       {
-        "en": "eat",
-        "vi": "ăn"
+        "en": "exercise",
+        "vi": "tập thể dục"
       },
       {
-        "en": "drink",
-        "vi": "uống"
+        "en": "healthy",
+        "vi": "khỏe mạnh"
       },
       {
-        "en": "read",
-        "vi": "đọc"
+        "en": "sleep",
+        "vi": "giấc ngủ; ngủ"
       },
       {
-        "en": "watch",
-        "vi": "xem"
+        "en": "mineral water",
+        "vi": "nước khoáng"
       }
     ],
     "listen": [
       {
-        "en": "I live in Bắc Ninh.",
-        "vi": "Tôi sống ở Bắc Ninh."
+        "en": "I usually wake up at 7 a.m. and have breakfast before going to work.",
+        "vi": "Tôi thường thức dậy lúc 7 giờ sáng và ăn sáng trước khi đi làm."
       },
       {
-        "en": "You work hard.",
-        "vi": "Bạn làm việc chăm chỉ."
+        "en": "I always ride my motorbike to the office because it is convenient.",
+        "vi": "Tôi luôn đi xe máy đến văn phòng vì tiện."
       },
       {
-        "en": "We study English.",
-        "vi": "Chúng tôi học tiếng Anh."
+        "en": "I sometimes go to the gym after work to exercise and stay healthy.",
+        "vi": "Tôi thỉnh thoảng đến phòng gym sau giờ làm để tập và giữ sức khỏe."
       },
       {
-        "en": "They play football.",
-        "vi": "Họ chơi bóng đá."
+        "en": "I usually study English for 30 minutes every evening.",
+        "vi": "Tôi thường học tiếng Anh 30 phút mỗi tối."
       },
       {
-        "en": "I eat breakfast at 6.",
-        "vi": "Tôi ăn sáng lúc 6 giờ."
+        "en": "I don't usually go to bed late because I want to get enough sleep.",
+        "vi": "Tôi thường không đi ngủ muộn vì muốn ngủ đủ giấc."
       },
       {
-        "en": "We watch TV in the evening.",
-        "vi": "Chúng tôi xem TV buổi tối."
+        "en": "I never drink sugary drinks because I prefer mineral water.",
+        "vi": "Tôi không bao giờ uống nước ngọt vì thích nước khoáng."
       }
     ],
     "copy": [
-      "Viết bảng: I/You/We/They + động từ (V) nguyên mẫu.",
-      "Chép 6 câu nghe. Đọc to 3 vòng."
+      "Ghi tiêu đề: Daily Routines (Thói quen hằng ngày).",
+      "Chép 6 câu bài mẫu từ phần Nghe (Anh | Việt). Gạch usually / always / sometimes / never / don't.",
+      "Đọc to 3 vòng."
     ],
     "exercise": [
-      "1. Viết 3 câu khẳng định về thói quen của Nam.",
-      "2. Viết 2 câu phủ định.",
-      "3. Dùng usually/always/sometimes trong ít nhất 2 câu.",
-      "4. Đọc đoạn nghe và trả lời: What does Nam usually do?",
-      "5. Kiểm tra lại -s với he/she/it trong câu của em."
+      "1. Gạch trong bài mẫu: 3 câu khẳng định + trạng từ; 1 câu don't usually; 1 câu never.",
+      "2. Viết lại 6 câu bài mẫu vào vở (hoặc chép lại một lần nữa).",
+      "3. Viết 4–6 câu về thói quen của em theo mẫu (đi học, ăn sáng, học Anh…).",
+      "4. Trong bài của em: ít nhất 2 câu có usually hoặc always.",
+      "5. Ít nhất 1 câu phủ định (don't / never)."
     ],
     "answers": [
-      "1 live",
-      "2 work",
-      "3 study",
-      "4 play",
-      "5 eat",
-      "6 watch",
-      "7 read",
-      "8 mẫu: I live in Bắc Ninh. I study English every day."
+      "Mẫu 1: I usually wake up at 7 a.m. and have breakfast before going to work.",
+      "Mẫu 2: I always ride my motorbike to the office because it is convenient.",
+      "Mẫu 3: I sometimes go to the gym after work to exercise and stay healthy.",
+      "Mẫu 4: I usually study English for 30 minutes every evening.",
+      "Mẫu 5: I don't usually go to bed late because I want to get enough sleep.",
+      "Mẫu 6: I never drink sugary drinks because I prefer mineral water.",
+      "HS lớp 9 có thể đổi: going to work → going to school; office → school."
     ],
-    "recall": "Nói nhanh: I live, You work, We study, They play."
+    "recall": "Đọc to 2 câu từ Daily Routines (không nhìn vở)."
   },
   {
     "day": 5,
     "week": 1,
     "title": "Câu hỏi Present Simple",
-    "aim": "Đặt câu hỏi Wh- với do/does trong Present Simple.",
-    "rule": "Wh- + do/does + chủ ngữ (S) + động từ (V)? Ví dụ: What do you study? Where does she live? When do they play? How often do you exercise?",
+    "aim": "Biết cách đặt câu hỏi với What, Where, When, Why, Who, How kết hợp Do/Does trong thì Present Simple.",
+    "rule": "Wh-word + Do/Does + S + V (nguyên mẫu)? Do → I/you/we/they. Does → he/she/it. Sau Does, động từ không thêm -s.",
     "words": [
       {
-        "en": "how often",
-        "vi": "bao lâu một lần"
+        "en": "what",
+        "vi": "cái gì"
       },
       {
-        "en": "what time",
-        "vi": "mấy giờ"
+        "en": "where",
+        "vi": "ở đâu"
       },
       {
-        "en": "start",
-        "vi": "bắt đầu"
+        "en": "when",
+        "vi": "khi nào"
       },
       {
-        "en": "finish",
-        "vi": "kết thúc"
+        "en": "why",
+        "vi": "tại sao"
       },
       {
-        "en": "begin",
-        "vi": "bắt đầu"
+        "en": "who",
+        "vi": "ai"
       },
       {
-        "en": "end",
-        "vi": "kết thúc"
+        "en": "how",
+        "vi": "như thế nào"
       },
       {
-        "en": "exercise",
-        "vi": "tập thể dục"
+        "en": "improve",
+        "vi": "cải thiện / tiến bộ"
       }
     ],
     "listen": [
@@ -394,47 +386,52 @@
         "vi": "Cô ấy sống ở đâu?"
       },
       {
-        "en": "When do they play football?",
-        "vi": "Họ chơi bóng khi nào?"
+        "en": "When do you wake up?",
+        "vi": "Bạn thức dậy khi nào?"
       },
       {
-        "en": "What time does school start?",
-        "vi": "Trường bắt đầu mấy giờ?"
+        "en": "Why do you study English?",
+        "vi": "Tại sao bạn học tiếng Anh?"
       },
       {
-        "en": "How often do you exercise?",
-        "vi": "Bạn tập thể dục bao lâu một lần?"
+        "en": "Who do you live with?",
+        "vi": "Bạn sống cùng ai?"
       },
       {
-        "en": "Why does he study English?",
-        "vi": "Tại sao anh ấy học tiếng Anh?"
+        "en": "How do you go to school?",
+        "vi": "Bạn đi học bằng cách nào?"
       }
     ],
     "copy": [
-      "Viết mẫu: Wh- + do/does + chủ ngữ (S) + động từ (V)?",
-      "Chép 6 câu hỏi nghe. Trả lời 2 câu bằng miệng."
+      "Viết công thức: Wh-word + Do/Does + S + V (nguyên mẫu)?",
+      "Ghi bảng 6 Wh-: What (cái gì), Where (ở đâu), When (khi nào), Why (tại sao), Who (ai), How (như thế nào).",
+      "Chép 6 câu hỏi phần Nghe. Trả lời miệng 2 câu (câu hỏi + câu trả lời ngắn)."
     ],
     "exercise": [
       "1. What ___ you study? (do/does)",
       "2. Where ___ she live?",
-      "3. When ___ they play football?",
-      "4. What time ___ school start?",
-      "5. Trả lời: What do you study? → I study English.",
-      "6. Trả lời: Where does Nam live? → He lives in Bắc Ninh.",
-      "7. Viết câu hỏi: Bạn tập thể dục bao lâu một lần?",
-      "8. Viết câu hỏi: Trường kết thúc mấy giờ?"
+      "3. When ___ you wake up?",
+      "4. Why ___ you study English?",
+      "5. Who ___ you live with?",
+      "6. How ___ Nam go to school?",
+      "7. Sắp xếp: you / do / What / study / ?",
+      "8. Sắp xếp: does / Where / she / live / ?",
+      "9. Viết câu hỏi: Bạn học tiếng Anh khi nào?",
+      "10. Viết câu hỏi: Tại sao em muốn cải thiện tiếng Anh?"
     ],
     "answers": [
       "1 do",
       "2 does",
       "3 do",
-      "4 does",
-      "5 I study English.",
-      "6 He lives in Bắc Ninh.",
-      "7 How often do you exercise?",
-      "8 What time does school finish/end?"
+      "4 do",
+      "5 do",
+      "6 does",
+      "7 What do you study?",
+      "8 Where does she live?",
+      "9 When do you study English?",
+      "10 Why do you want to improve your English?"
     ],
-    "recall": "Hỏi phụ huynh 2 câu Wh-: What do you...? Where do you...?"
+    "recall": "Hỏi phụ huynh 2 câu Wh- (When / Why / How…). Nhớ: sau Does → V nguyên mẫu."
   },
   {
     "day": 6,

@@ -41,26 +41,31 @@ export function SentenceDragExercise({
       <Card size="small" className="practice-panel-card">
       <div className="practice-sentence-list">
         {config.sentences.map((sentence) => (
-          <p key={sentence.id} className="practice-sentence-line">
-            {sentence.parts.map((part, index) => {
-              if (part.kind === "text") {
-                return <span key={index}>{part.value}</span>;
-              }
+          <div key={sentence.id} className="practice-sentence-block">
+            <p className="practice-sentence-line">
+              {sentence.parts.map((part, index) => {
+                if (part.kind === "text") {
+                  return <span key={index}>{part.value}</span>;
+                }
 
-              const wordId = state.answers[part.id];
-              return (
-                <DropSlot
-                  key={part.id}
-                  id={part.id}
-                  value={wordId ? getLabel(wordId) : undefined}
-                  state={getItemState(state.feedback, part.id)}
-                  width={part.width}
-                  onClick={() => selectedWordId && onAssign(part.id, selectedWordId)}
-                  onClear={() => onClear(part.id)}
-                />
-              );
-            })}
-          </p>
+                const wordId = state.answers[part.id];
+                return (
+                  <DropSlot
+                    key={part.id}
+                    id={part.id}
+                    value={wordId ? getLabel(wordId) : undefined}
+                    state={getItemState(state.feedback, part.id)}
+                    width={part.width}
+                    onClick={() => selectedWordId && onAssign(part.id, selectedWordId)}
+                    onClear={() => onClear(part.id)}
+                  />
+                );
+              })}
+            </p>
+            {sentence.hint ? (
+              <p className="practice-sentence-hint">{sentence.hint}</p>
+            ) : null}
+          </div>
         ))}
       </div>
       </Card>

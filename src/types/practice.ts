@@ -71,6 +71,8 @@ export interface DialogueFillExerciseConfig {
 
 export interface SentenceWithBlank {
   id: string;
+  /** Gợi ý mức độ (vd. %) — hiển thị dưới câu, không trên word bank. */
+  hint?: string;
   parts: Array<
     | { kind: "text"; value: string }
     | { kind: "blank"; id: string; correctWordId: string; width?: "sm" | "md" | "lg" }

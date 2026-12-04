@@ -3559,6 +3559,18 @@ h3 {
   line-height: 2;
 }
 
+.practice-sentence-block + .practice-sentence-block {
+  margin-top: 2px;
+}
+
+.practice-sentence-hint {
+  margin: 0 0 4px;
+  padding-left: 2px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
 .practice-category-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3676,6 +3688,14 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+}
+
+.practice-dropdown-select.ant-select {
+  min-width: 12rem;
+}
+
+.practice-dropdown-select .ant-select-selector {
+  min-width: 12rem !important;
 }
 
 .practice-inline-field--block {

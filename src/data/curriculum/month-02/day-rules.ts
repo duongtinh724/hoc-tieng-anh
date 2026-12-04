@@ -61,16 +61,135 @@ export const DAY_RULES: Record<number, RuleItem[]> = {
     },
   ],
   3: [
-    { text: "Trạng từ tần suất trước động từ thường.", example: "I usually study." },
-    { text: "always, usually, sometimes, never.", example: "She never eats meat." },
+    {
+      text: "Từ vựng: trạng từ tần suất (Adverbs of frequency)",
+      example: "I always drink coffee in the morning.",
+      exampleVi: "Tôi luôn uống cà phê buổi sáng.",
+      detail:
+        "Dùng trong câu Present Simple để nói «bao lâu một lần» — từ 100% (luôn) đến 0% (không bao giờ).",
+      table: {
+        headers: ["Từ", "Mức", "Nghĩa", "Ví dụ"],
+        rows: [
+          ["always", "100%", "Luôn luôn", "I always drink coffee in the morning."],
+          ["usually", "80%", "Thường xuyên", "I usually study English every day."],
+          ["sometimes", "50%", "Thỉnh thoảng", "I sometimes play badminton at weekends."],
+          ["never", "0%", "Không bao giờ", "She never drinks coffee."],
+        ],
+      },
+      note: "every day = mỗi ngày (cụm thời gian). Khác always/usually… nhưng hay đi chung trong câu thói quen.",
+    },
+    {
+      text: "Quy tắc 1: Trước động từ thường (V)\nCấu trúc: Chủ ngữ (S) + trạng từ + động từ (V)",
+      example: "I always study English.",
+      exampleVi: "Tôi luôn học tiếng Anh.",
+      table: {
+        headers: ["Chủ ngữ", "Ví dụ"],
+        rows: [
+          ["I", "I always study English."],
+          ["He / She", "He usually plays football."],
+          ["We / They", "We sometimes eat out."],
+          ["She", "She never drinks coffee."],
+        ],
+      },
+      note:
+        "He / She / It: trạng từ vẫn đứng trước động từ, nhưng động từ có -s: She usually goes (đúng) — không She usually go.",
+    },
+    {
+      text: "Quy tắc 2: Sau am / is / are (to be)\nCấu trúc: S + am/is/are + trạng từ",
+      example: "She is usually happy.",
+      exampleVi: "Cô ấy thường vui.",
+      examples: [
+        { en: "I am always busy.", vi: "Tôi luôn bận." },
+        { en: "She is usually happy.", vi: "Cô ấy thường vui." },
+        { en: "They are sometimes late.", vi: "Họ thỉnh thoảng đến muộn." },
+        { en: "He is never tired.", vi: "Anh ấy không bao giờ mệt." },
+      ],
+      note:
+        "Mẹo ghi nhớ:\nĐộng từ thường → trạng từ đứng trước.\nam / is / are → trạng từ đứng sau.",
+    },
   ],
   4: [
-    { text: "Viết 4–6 câu về thói quen (PS).", example: "I usually get up at 6." },
-    { text: "Dùng khẳng định, phủ định, trạng từ tần suất.", example: "I don't watch TV much." },
+    {
+      text: "Bài mẫu: Daily Routines — 6 câu Present Simple",
+      example: "I usually study English for 30 minutes every evening.",
+      exampleVi: "Tôi thường học tiếng Anh 30 phút mỗi tối.",
+      detail:
+        "Mỗi câu một ý. Kết hợp **khẳng định**, **phủ định** và **trạng từ tần suất** (usually, always, sometimes, never).\n" +
+        "Học sinh lớp 9 có thể viết bài riêng: đổi *work / office* → *school* nếu cần.",
+      table: {
+        headers: ["#", "Câu mẫu (rút gọn)", "Loại"],
+        rows: [
+          ["1", "I usually wake up… and have breakfast…", "khẳng định + usually"],
+          ["2", "I always ride my motorbike…", "khẳng định + always"],
+          ["3", "I sometimes go to the gym…", "khẳng định + sometimes"],
+          ["4", "I usually study English… every evening.", "khẳng định + usually"],
+          ["5", "I don't usually go to bed late…", "phủ định + don't usually"],
+          ["6", "I never drink sugary drinks…", "phủ định + never"],
+        ],
+      },
+      note: "Chép từ phần Nghe · Viết 4–6 câu của em theo mẫu.",
+    },
+    {
+      text: "Viết bài của em — checklist",
+      example: "I usually get up at 6 before I go to school.",
+      exampleVi: "Tôi thường dậy lúc 6 trước khi đi học.",
+      examples: [
+        { en: "At least 2 sentences with usually or always.", vi: "Ít nhất 2 câu có usually hoặc always." },
+        { en: "At least 1 sentence with don't or never.", vi: "Ít nhất 1 câu có don't hoặc never." },
+        { en: "One idea per sentence.", vi: "Mỗi câu một ý rõ." },
+      ],
+    },
   ],
   5: [
-    { text: "Wh- + do/does + chủ ngữ (S) + động từ (V)?", example: "What do you study?" },
-    { text: "Where does she live?", example: "She lives in Bắc Ninh." },
+    {
+      text: "Công thức: Wh- questions trong Present Simple",
+      example: "What do you do?",
+      exampleVi: "Bạn làm gì?",
+      detail:
+        "**Wh-word + Do/Does + S + V (nguyên mẫu) + …?**\n" +
+        "Dùng **do** với I / you / we / they.\nDùng **does** với he / she / it.",
+      table: {
+        headers: ["Aux", "Chủ ngữ", "Ví dụ"],
+        rows: [
+          ["Do", "I / You / We / They", "What do you study? · Where do they live?"],
+          ["Does", "He / She / It", "What does he do? · Where does she work?"],
+        ],
+      },
+      note: "Sai: Where does he works? → Đúng: Where does he work?",
+    },
+    {
+      text: "Sáu từ để hỏi thường gặp (Wh- words)",
+      example: "When do you study English?",
+      exampleVi: "Khi nào bạn học tiếng Anh?",
+      table: {
+        headers: ["Wh-word", "Nghĩa", "Ví dụ"],
+        rows: [
+          ["What", "Cái gì", "What do you eat?"],
+          ["Where", "Ở đâu", "Where do you live?"],
+          ["When", "Khi nào", "When do you wake up?"],
+          ["Why", "Tại sao", "Why do you study English?"],
+          ["Who", "Ai", "Who do you live with?"],
+          ["How", "Như thế nào", "How do you go to work?"],
+        ],
+      },
+    },
+    {
+      text: "Ví dụ về thói quen / đời sống hằng ngày",
+      example: "What time do you wake up?",
+      exampleVi: "Mấy giờ bạn thức dậy?",
+      detail:
+        "What time do you wake up?\nWhere do you work? (học sinh: *go to school*)\nHow do you go to the office?\nWhat do you usually do after work?\nWhen do you study English?\nWhy do you want to improve your English?",
+      examples: [
+        {
+          en: "After Does, verb is always base form (no -s).",
+          vi: "Sau Does, động từ luôn ở dạng nguyên mẫu (không -s).",
+        },
+        {
+          en: "One Wh- word at the start of the question.",
+          vi: "Một từ Wh- đứng đầu câu hỏi.",
+        },
+      ],
+    },
   ],
   6: [
     { text: "He / She / It + động từ (V-s) — ôn nhanh.", example: "He goes. She studies." },
