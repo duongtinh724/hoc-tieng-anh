@@ -15,17 +15,29 @@ import {
   PRACTICE_LOCKED_MESSAGE,
 } from "@/lib/practice/practice-unlock";
 
+import type { ScreenState } from "@/types/practice";
+
 interface PracticePageProps {
   month: number;
   day: number;
+  savedSubmissionStates?: ScreenState[] | null;
   onClose: () => void;
   onComplete?: () => void;
   onQuizScore?: (score: number) => void;
+  onSaveSubmission?: (states: ScreenState[]) => void;
 }
 
-export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: PracticePageProps) {
+export function PracticePage({
+  month,
+  day,
+  savedSubmissionStates,
+  onClose,
+  onComplete,
+  onQuizScore,
+  onSaveSubmission,
+}: PracticePageProps) {
   const locked = hasPracticeLesson(month, day) && !isPracticeSessionOpen(month, day);
-  const session = usePracticeSession(month, day);
+  const session = usePracticeSession(month, day, savedSubmissionStates);
   const completionRecordedRef = useRef(false);
   const quizRecordedRef = useRef(false);
   const [quizStarted, setQuizStarted] = useState(false);
@@ -41,6 +53,34 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
     quizRecordedRef.current = false;
     setQuizStarted(false);
   }, [month, day]);
+
+  useEffect(() => {
+    if (session.isSubmittedTest) {
+      setQuizStarted(true);
+    }
+  }, [session.isSubmittedTest, month, day]);
+
+  const submissionSavedRef = useRef(false);
+  useEffect(() => {
+    const alreadyStored = savedSubmissionStates?.some((entry) => entry.checked);
+    submissionSavedRef.current = Boolean(alreadyStored);
+  }, [month, day, savedSubmissionStates]);
+
+  useEffect(() => {
+    const screen = session.screen;
+    if (!screen || (screen.type !== "quiz" && screen.type !== "exam")) return;
+    if (!session.state?.checked) return;
+    if (submissionSavedRef.current) return;
+    submissionSavedRef.current = true;
+    onSaveSubmission?.(session.screenStates);
+  }, [
+    month,
+    day,
+    onSaveSubmission,
+    session.screen,
+    session.screenStates,
+    session.state?.checked,
+  ]);
 
   useEffect(() => {
     if (!session.allScreensPassed || completionRecordedRef.current) return;
@@ -127,9 +167,11 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
                 quizStarted={quizStarted}
                 onQuizStart={() => setQuizStarted(true)}
                 onReset={() => {
+                  if (session.isSubmittedTest) return;
                   setQuizStarted(false);
                   session.resetScreen();
                 }}
+                testSubmitted={session.isSubmittedTest}
               />
             </main>
 
@@ -142,6 +184,7 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
               canRevealAnswerKey={session.canRevealAnswerKey}
               isSelfWriting={session.isSelfWriting}
               isQuiz={session.isQuiz}
+              lockReset={session.isSubmittedTest}
               showSubmit={
                 session.isExam
                   ? false
@@ -151,6 +194,7 @@ export function PracticePage({ month, day, onClose, onComplete, onQuizScore }: P
               answerKeyRevealed={session.state.answerKeyRevealed}
               showAnswerKey={session.showAnswerKey}
               onReset={() => {
+                if (session.isSubmittedTest) return;
                 setQuizStarted(false);
                 session.resetScreen();
               }}

@@ -15,6 +15,8 @@ interface PracticeFooterProps {
   canRevealAnswerKey: boolean;
   isSelfWriting: boolean;
   isQuiz: boolean;
+  /** Quiz/exam đã nộp — ẩn Làm lại */
+  lockReset?: boolean;
   showSubmit?: boolean;
   passed: boolean;
   answerKeyRevealed: boolean;
@@ -37,6 +39,7 @@ export function PracticeFooter({
   canRevealAnswerKey,
   isSelfWriting,
   isQuiz,
+  lockReset = false,
   showSubmit = true,
   passed,
   answerKeyRevealed,
@@ -52,7 +55,9 @@ export function PracticeFooter({
   return (
     <footer className="practice-footer">
       <div className="practice-footer-left">
-        <Button icon={<RedoOutlined />} onClick={onReset} aria-label="Làm lại" />
+        {!lockReset ? (
+          <Button icon={<RedoOutlined />} onClick={onReset} aria-label="Làm lại" />
+        ) : null}
         <Button icon={<BulbOutlined />} onClick={onToggleHint}>
           Gợi ý
         </Button>

@@ -19,6 +19,7 @@ interface FoundationExamExerciseProps {
   started: boolean;
   onStart: () => void;
   onRetake: () => void;
+  allowRetake?: boolean;
 }
 
 function formatTime(seconds: number): string {
@@ -45,6 +46,7 @@ export function FoundationExamExercise({
   started,
   onStart,
   onRetake,
+  allowRetake = true,
 }: FoundationExamExerciseProps) {
   const [currentNumber, setCurrentNumber] = useState(1);
   const [remaining, setRemaining] = useState(config.timeLimitSeconds);
@@ -135,7 +137,9 @@ export function FoundationExamExercise({
             </li>
             <li>
               <span>Pass mark</span>
-              <strong>6 / 10</strong>
+              <strong>
+                {config.passScore} / {config.maxScore}
+              </strong>
             </li>
           </ul>
           <h3>Cấu trúc bài thi</h3>
@@ -172,6 +176,7 @@ export function FoundationExamExercise({
         grade={grade}
         elapsed={elapsed}
         onRetake={onRetake}
+        allowRetake={allowRetake}
       />
     );
   }
@@ -309,9 +314,9 @@ function ExamHeader({ config }: { config: ExamExerciseConfig }) {
         <p>{config.subtitle}</p>
       </div>
       <ul>
-        <li>40 minutes</li>
-        <li>27 questions</li>
-        <li>10 points</li>
+        <li>{Math.round(config.timeLimitSeconds / 60)} minutes</li>
+        <li>{config.questions.length} questions</li>
+        <li>{config.maxScore} points</li>
       </ul>
     </header>
   );
@@ -400,11 +405,13 @@ function ExamResults({
   grade,
   elapsed,
   onRetake,
+  allowRetake = true,
 }: {
   config: ExamExerciseConfig;
   grade: ExamGrade;
   elapsed: number;
   onRetake: () => void;
+  allowRetake?: boolean;
 }) {
   const percent = Math.round((grade.total / grade.maxScore) * 100);
 
@@ -528,9 +535,15 @@ function ExamResults({
             ))}
           </ul>
         )}
-        <button type="button" className="exam-primary" onClick={onRetake}>
-          Retake Test
-        </button>
+        {allowRetake ? (
+          <button type="button" className="exam-primary" onClick={onRetake}>
+            Retake Test
+          </button>
+        ) : (
+          <p className="exam-locked-note">
+            Bài đã nộp. Bạn có thể xem lại đáp án phía trên; không làm lại được.
+          </p>
+        )}
       </section>
     </div>
   );

@@ -22,7 +22,7 @@ export interface ExamWritingBreakdown {
   structure: number;
   length: number;
   notes: string[];
-  rubric?: "intro" | "family";
+  rubric?: "intro" | "family" | "routine";
 }
 
 export interface ExamSectionScore {
@@ -151,6 +151,40 @@ function gradeFamilyWriting(text: string): { earned: number; breakdown: ExamWrit
   };
 }
 
+/** Câu thói quen + trạng từ tần suất (≈0.2/câu). */
+function gradeRoutineWriting(
+  text: string,
+  maxPoints: number,
+): { earned: number; breakdown: ExamWritingBreakdown } {
+  const notes: string[] = [];
+  const lower = text.toLowerCase();
+  const words = countWords(text);
+  const hasFrequency =
+    /\b(always|usually|often|sometimes|never|rarely|every day)\b/.test(lower);
+  let earned = 0;
+  if (words >= 4 && hasFrequency) {
+    earned = maxPoints;
+  } else if (words >= 3 && hasFrequency) {
+    earned = roundScore(maxPoints * 0.5);
+    notes.push("Thêm vài từ cho câu rõ nghĩa hơn.");
+  } else {
+    if (!hasFrequency) notes.push("Cần một trạng từ tần suất (always, usually, often…).");
+    if (words < 3) notes.push("Câu còn quá ngắn.");
+  }
+  return {
+    earned: roundScore(earned),
+    breakdown: {
+      info: earned,
+      toBe: 0,
+      articles: 0,
+      structure: 0,
+      length: 0,
+      notes,
+      rubric: "routine",
+    },
+  };
+}
+
 function gradeWriting(text: string): { earned: number; breakdown: ExamWritingBreakdown } {
   const notes: string[] = [];
   const lower = text.toLowerCase();
@@ -238,6 +272,9 @@ function displayCorrectAnswer(question: ExamQuestion, raw: string | string[] | u
     if (question.writingRubric === "family") {
       return "4–5 câu về gia đình, trường và nhà (have/has, there is/are, my…).";
     }
+    if (question.writingRubric === "routine") {
+      return "Một câu đúng PS + trạng từ tần suất (always, usually, often…).";
+    }
     return "Đoạn 40–60 từ: tên, tuổi, quê, nơi ở, gia đình, sở thích.";
   }
   if (question.options && typeof raw === "string") {
@@ -260,10 +297,12 @@ export function gradeExam(config: ExamExerciseConfig, state: ScreenState): ExamG
         const graded =
           question.writingRubric === "family"
             ? gradeFamilyWriting(rawAnswer)
-            : gradeWriting(rawAnswer);
+            : question.writingRubric === "routine"
+              ? gradeRoutineWriting(rawAnswer, question.points)
+              : gradeWriting(rawAnswer);
         writing = graded.breakdown;
         earned =
-          question.writingRubric === "family"
+          question.writingRubric === "family" || question.writingRubric === "routine"
             ? graded.earned
             : roundScore(graded.earned * question.points);
         correct = earned >= question.points * 0.6;

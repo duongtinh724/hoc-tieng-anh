@@ -33,6 +33,7 @@ interface ScreenRendererProps {
   quizStarted: boolean;
   onQuizStart: () => void;
   onReset: () => void;
+  testSubmitted?: boolean;
 }
 
 function renderExercise(props: ScreenRendererProps) {
@@ -128,6 +129,7 @@ function renderExercise(props: ScreenRendererProps) {
           started={quizStarted}
           onStart={onQuizStart}
           onRetake={props.onReset}
+          allowRetake={!props.testSubmitted}
         />
       );
     case "self-writing":

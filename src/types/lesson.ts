@@ -1,3 +1,5 @@
+import type { ScreenState } from "@/types/practice";
+
 export interface WordPair {
   en: string;
   vi: string;
@@ -69,6 +71,12 @@ export interface MonthConfig {
   goal: string;
 }
 
+/** Bài quiz/exam đã nộp — lưu để xem lại, không làm lại. */
+export interface PracticeSubmissionRecord {
+  states: ScreenState[];
+  submittedAt: number;
+}
+
 export interface LessonState {
   month: number;
   week: number;
@@ -78,6 +86,8 @@ export interface LessonState {
   practiceCompletions?: Record<string, number>;
   /** Điểm bài kiểm tra trên thang 10 — key: "tháng-ngày" */
   quizScores?: Record<string, number>;
+  /** Trạng thái bài kiểm tra đã nộp — key: "tháng-ngày" */
+  practiceSubmissions?: Record<string, PracticeSubmissionRecord>;
   /** Tab đang mở — khôi phục sau reload */
   activeSection?: AppSection;
   /** Ngày đang mở màn luyện tập full-screen. null = không mở. */

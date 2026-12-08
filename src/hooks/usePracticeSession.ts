@@ -2,10 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { getPracticeLesson } from "@/data/practice";
-import {
-  createInitialScreenState,
-  createInitialScreenStates,
-} from "@/lib/practice/create-screen-state";
+import { createInitialScreenState } from "@/lib/practice/create-screen-state";
 import {
   shufflePracticeScreens,
   shuffleScreen,
@@ -23,6 +20,10 @@ import {
   matchesDictation,
   validateScreen,
 } from "@/lib/practice/validate-screen";
+import {
+  isSubmittedTestScreen,
+  mergeSavedSubmissionStates,
+} from "@/lib/practice/restore-submission";
 import type { ItemState, PracticeLesson, ScreenState } from "@/types/practice";
 
 function moveItem<T>(items: T[], from: number, to: number): T[] {
@@ -32,21 +33,32 @@ function moveItem<T>(items: T[], from: number, to: number): T[] {
   return next;
 }
 
-function buildShuffledSession(month: number, day: number) {
+function buildShuffledSession(
+  month: number,
+  day: number,
+  savedStates?: ScreenState[] | null,
+) {
   const lesson = getPracticeLesson(month, day);
   if (!lesson) {
     return { screens: [] as PracticeScreenConfig[], states: [] as ScreenState[] };
   }
 
   const screens = shufflePracticeScreens(lesson.screens);
-  return { screens, states: createInitialScreenStates(screens) };
+  return {
+    screens,
+    states: mergeSavedSubmissionStates(screens, savedStates),
+  };
 }
 
-export function usePracticeSession(month: number, day: number) {
+export function usePracticeSession(
+  month: number,
+  day: number,
+  savedStates?: ScreenState[] | null,
+) {
   const lesson = useMemo(() => getPracticeLesson(month, day), [month, day]);
   const skipDayChangeEffectRef = useRef(true);
   const [{ screens: shuffledScreens, states: screenStates }, setSession] =
-    useState(() => buildShuffledSession(month, day));
+    useState(() => buildShuffledSession(month, day, savedStates));
   const [currentScreen, setCurrentScreen] = useState(0);
   const [hintOpen, setHintOpen] = useState(false);
   const [selectedWordId, setSelectedWordId] = useState<string | null>(null);
@@ -58,12 +70,12 @@ export function usePracticeSession(month: number, day: number) {
       return;
     }
 
-    setSession(buildShuffledSession(month, day));
+    setSession(buildShuffledSession(month, day, savedStates));
     setCurrentScreen(0);
     setSelectedWordId(null);
     setShowAnswerKey(false);
     setHintOpen(false);
-  }, [month, day]);
+  }, [month, day, savedStates]);
 
   const screen = shuffledScreens[currentScreen];
   const state = screenStates[currentScreen];
@@ -307,6 +319,7 @@ export function usePracticeSession(month: number, day: number) {
 
   const resetScreen = useCallback(() => {
     if (!lesson) return;
+    if (isSubmittedTestScreen(screen, state)) return;
 
     const reshuffled = shuffleScreen(lesson.screens[currentScreen]);
     setSession((prev) => ({
@@ -321,7 +334,7 @@ export function usePracticeSession(month: number, day: number) {
     }));
     setSelectedWordId(null);
     setShowAnswerKey(false);
-  }, [currentScreen, lesson]);
+  }, [currentScreen, lesson, screen, state]);
 
   const goToScreen = useCallback((index: number) => {
     if (!lesson) return;
@@ -357,6 +370,7 @@ export function usePracticeSession(month: number, day: number) {
     Boolean(state?.passed) && currentScreen < shuffledScreens.length - 1;
   const isSelfWriting = screen?.type === "self-writing";
   const isExam = screen?.type === "exam";
+  const isSubmittedTest = isSubmittedTestScreen(screen, state);
   const canRevealAnswerKey = Boolean(
     !isSelfWriting &&
       !isExam &&
@@ -392,6 +406,8 @@ export function usePracticeSession(month: number, day: number) {
     isSelfWriting,
     isQuiz: screen?.type === "quiz",
     isExam,
+    isSubmittedTest,
+    screenStates,
     allScreensPassed,
     setHintOpen,
     setSelectedWordId,

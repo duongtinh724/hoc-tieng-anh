@@ -16,7 +16,8 @@ import { hasPracticeLesson } from "@/data/practice";
 import { isPracticeSessionOpen } from "@/lib/practice/practice-unlock";
 import { readAppUrl, writeAppUrl } from "@/lib/app-url";
 import { getPracticeCompletionKey } from "@/lib/practice/progress";
-import type { AppSection, LessonState } from "@/types/lesson";
+import type { AppSection, LessonState, PracticeSubmissionRecord } from "@/types/lesson";
+import type { ScreenState } from "@/types/practice";
 
 interface LegacyState {
   week: number;
@@ -273,6 +274,32 @@ export function useLessonState() {
     }));
   }, []);
 
+  const recordPracticeSubmission = useCallback(
+    (month: number, day: number, states: ScreenState[]) => {
+      const key = getPracticeCompletionKey(month, day);
+      const record: PracticeSubmissionRecord = {
+        states,
+        submittedAt: Date.now(),
+      };
+      setState((prev) => ({
+        ...prev,
+        practiceSubmissions: {
+          ...(prev.practiceSubmissions ?? {}),
+          [key]: record,
+        },
+      }));
+    },
+    [],
+  );
+
+  const getPracticeSubmission = useCallback(
+    (month: number, day: number): PracticeSubmissionRecord | undefined => {
+      const key = getPracticeCompletionKey(month, day);
+      return state.practiceSubmissions?.[key];
+    },
+    [state.practiceSubmissions],
+  );
+
   const toggleDayDone = useCallback((day: number, done: boolean) => {
     setState((prev) => {
       const key = String(prev.month);
@@ -330,5 +357,8 @@ export function useLessonState() {
     practiceCompletions: state.practiceCompletions ?? {},
     quizScores: state.quizScores ?? {},
     recordQuizScore,
+    recordPracticeSubmission,
+    getPracticeSubmission,
+    practiceSubmissions: state.practiceSubmissions ?? {},
   };
 }

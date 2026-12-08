@@ -44,6 +44,8 @@ export function LessonApp() {
     practiceCompletions,
     quizScores,
     recordQuizScore,
+    recordPracticeSubmission,
+    getPracticeSubmission,
   } = useLessonState();
   const [vocabDue, setVocabDue] = useState(false);
   const totalDays = getTotalDays(state.month);
@@ -58,6 +60,14 @@ export function LessonApp() {
       recordQuizScore(state.month, openPracticeDay, score);
     },
     [openPracticeDay, recordQuizScore, state.month],
+  );
+
+  const handleSavePracticeSubmission = useCallback(
+    (states: import("@/types/practice").ScreenState[]) => {
+      if (openPracticeDay === null) return;
+      recordPracticeSubmission(state.month, openPracticeDay, states);
+    },
+    [openPracticeDay, recordPracticeSubmission, state.month],
   );
 
   const todayReview = useTodayReview({
@@ -212,9 +222,13 @@ export function LessonApp() {
       <PracticePage
         month={state.month}
         day={openPracticeDay}
+        savedSubmissionStates={
+          getPracticeSubmission(state.month, openPracticeDay)?.states
+        }
         onClose={() => setOpenPracticeDay(null)}
         onComplete={handlePracticeComplete}
         onQuizScore={handleQuizScore}
+        onSaveSubmission={handleSavePracticeSubmission}
       />
     ) : null}
     {todayReview.open && todayReview.review ? (

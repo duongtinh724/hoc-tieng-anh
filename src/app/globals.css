@@ -5469,6 +5469,12 @@ h3 {
   padding-left: 18px;
 }
 
+.exam-locked-note {
+  margin: 12px 0 0;
+  color: var(--muted, #5c6b7a);
+  font-size: 0.95rem;
+}
+
 .exam-breakdown table {
   width: 100%;
   border-collapse: collapse;
