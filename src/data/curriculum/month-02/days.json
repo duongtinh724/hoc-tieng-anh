@@ -581,537 +581,311 @@
   {
     "day": 8,
     "week": 2,
-    "title": "Present Continuous: am/is/are + động từ (V-ing)",
-    "aim": "Hiểu cấu trúc am/is/are + động từ (V-ing) và khi nào dùng.",
-    "rule": "Present Continuous = đang làm gì đó NGAY BÂY GIỜ hoặc quanh thời điểm nói. Cấu trúc: am/is/are + động từ (V-ing). Dấu hiệu: now, at the moment, right now.",
+    "title": "am/is/are + V-ing — câu khẳng định",
+    "aim": "Hiểu thì hiện tại tiếp diễn (Present Continuous): hành động đang xảy ra tại thời điểm nói.\nBiết công thức S + am/is/are + V-ing và chọn am / is / are theo chủ ngữ.\nViết câu khẳng định với I, he/she/it, you/we/they.",
+    "rule": "Thì hiện tại tiếp diễn (Present Continuous) = đang làm ngay bây giờ. Công thức: S + am/is/are + V-ing. I→am · he/she/it→is · you/we/they→are. Động từ thêm -ing (play→playing).",
     "words": [
-      {
-        "en": "now",
-        "vi": "bây giờ"
-      },
-      {
-        "en": "at the moment",
-        "vi": "lúc này"
-      },
-      {
-        "en": "right now",
-        "vi": "ngay bây giờ"
-      },
-      {
-        "en": "doing",
-        "vi": "đang làm"
-      },
-      {
-        "en": "studying",
-        "vi": "đang học"
-      },
-      {
-        "en": "playing",
-        "vi": "đang chơi"
-      },
-      {
-        "en": "working",
-        "vi": "đang làm việc"
-      }
+      { "en": "study", "vi": "học" },
+      { "en": "eat", "vi": "ăn" },
+      { "en": "drink", "vi": "uống" },
+      { "en": "listen", "vi": "nghe" },
+      { "en": "sleep", "vi": "ngủ" },
+      { "en": "watch", "vi": "xem" },
+      { "en": "play", "vi": "chơi" }
     ],
     "listen": [
-      {
-        "en": "I am studying now.",
-        "vi": "Tôi đang học bây giờ."
-      },
-      {
-        "en": "She is reading a book.",
-        "vi": "Cô ấy đang đọc sách."
-      },
-      {
-        "en": "They are playing football.",
-        "vi": "Họ đang chơi bóng."
-      },
-      {
-        "en": "He is working at the moment.",
-        "vi": "Anh ấy đang làm việc lúc này."
-      },
-      {
-        "en": "We are watching TV.",
-        "vi": "Chúng tôi đang xem TV."
-      },
-      {
-        "en": "It is raining now.",
-        "vi": "Trời đang mưa bây giờ."
-      }
+      { "en": "I am doing my homework.", "vi": "Tôi đang làm bài tập." },
+      { "en": "My mother is cooking.", "vi": "Mẹ tôi đang nấu ăn." },
+      { "en": "The boys are playing football.", "vi": "Các cậu bé đang đá bóng." },
+      { "en": "My teacher is writing on the board.", "vi": "Giáo viên đang viết lên bảng." },
+      { "en": "We are learning English.", "vi": "Chúng tôi đang học tiếng Anh." },
+      { "en": "She is reading a book.", "vi": "Cô ấy đang đọc sách." }
     ],
     "copy": [
-      "Viết bảng: am/is/are + động từ (V-ing). Ghi dấu hiệu: now, at the moment.",
-      "Chép 6 câu nghe."
+      "Viết bảng: S + am/is/are + V-ing (I→am, he/she/it→is, you/we/they→are).",
+      "Chép 6 câu phần Nghe. Gạch am / is / are và đuôi -ing."
     ],
     "exercise": [
-      "1. I ___ ___ now. (study)",
-      "2. She ___ ___ a book. (read)",
-      "3. They ___ ___ football. (play)",
-      "4. He ___ ___ at the moment. (work)",
-      "5. We ___ ___ TV. (watch)",
-      "6. It ___ ___ now. (rain)",
-      "7. Dịch: Tôi đang học bây giờ.",
-      "8. Dịch: Trời đang mưa."
+      "Bài 1 — Chọn am, is, are:",
+      "1. I ___ reading.",
+      "2. She ___ watching TV.",
+      "3. They ___ playing.",
+      "4. My father ___ working.",
+      "5. We ___ learning English.",
+      "Bài 2 — V-ing:",
+      "6. I am ___ (read).",
+      "7. She is ___ (cook).",
+      "8. They are ___ (play) football.",
+      "Bài 3 — Sắp xếp:",
+      "9. is / She / a book / reading.",
+      "10. playing / They / are / football.",
+      "D — Viết 5 câu về hoạt động đang diễn ra xung quanh em (am/is/are + V-ing)."
     ],
     "answers": [
-      "1 am studying",
-      "2 is reading",
-      "3 are playing",
-      "4 is working",
-      "5 are watching",
-      "6 is raining",
-      "7 I am studying now.",
-      "8 It is raining now."
+      "B1: 1 am 2 is 3 are 4 is 5 are",
+      "B2: 6 reading 7 cooking 8 playing",
+      "B3: 9 She is reading a book.  10 They are playing football.",
+      "D: mẫu My brother is watching TV."
     ],
-    "recall": "Nhìn quanh phòng, nói 2 việc đang xảy ra: I am... / She is..."
+    "recall": "Nói 3 câu khẳng định PC: I am… / She is… / They are…"
   },
   {
     "day": 9,
     "week": 2,
-    "title": "I am doing...",
-    "aim": "Dùng I am + động từ (V-ing) để nói việc mình đang làm.",
-    "rule": "I am + động từ (V-ing). Quy tắc V-ing: thêm -ing (play → playing). Đuôi -e: bỏ e (make → making). Đuôi ngắn gấp đôi: run → running, sit → sitting.",
+    "title": "Quy tắc thêm -ing",
+    "aim": "Biết 4 quy tắc chính để thêm -ing: thông thường · bỏ e · gấp đôi phụ âm cuối (CVC) · -ie→y+ing.\nViết đúng dạng V-ing trong câu thì hiện tại tiếp diễn (Present Continuous).",
+    "rule": "Thường: +ing (play→playing). Kết -e: bỏ e (write→writing; see→seeing). CVC ngắn: gấp đôi (run→running). -ie: lie→lying.",
     "words": [
-      {
-        "en": "am doing",
-        "vi": "đang làm (I)"
-      },
-      {
-        "en": "making",
-        "vi": "đang làm/tạo"
-      },
-      {
-        "en": "running",
-        "vi": "đang chạy"
-      },
-      {
-        "en": "sitting",
-        "vi": "đang ngồi"
-      },
-      {
-        "en": "writing",
-        "vi": "đang viết"
-      },
-      {
-        "en": "listening",
-        "vi": "đang nghe"
-      },
-      {
-        "en": "talking",
-        "vi": "đang nói"
-      }
+      { "en": "writing", "vi": "đang viết" },
+      { "en": "swimming", "vi": "đang bơi" },
+      { "en": "running", "vi": "đang chạy" },
+      { "en": "lying", "vi": "đang nằm" },
+      { "en": "making", "vi": "đang làm/tạo" },
+      { "en": "driving", "vi": "đang lái xe" },
+      { "en": "stopping", "vi": "đang dừng" }
     ],
     "listen": [
-      {
-        "en": "I am doing my homework.",
-        "vi": "Tôi đang làm bài tập."
-      },
-      {
-        "en": "I am writing in my notebook.",
-        "vi": "Tôi đang viết vào vở."
-      },
-      {
-        "en": "I am listening to music.",
-        "vi": "Tôi đang nghe nhạc."
-      },
-      {
-        "en": "I am talking to my friend.",
-        "vi": "Tôi đang nói chuyện với bạn."
-      },
-      {
-        "en": "I am sitting at the desk.",
-        "vi": "Tôi đang ngồi ở bàn."
-      },
-      {
-        "en": "I am running in the park.",
-        "vi": "Tôi đang chạy ở công viên."
-      }
+      { "en": "He is playing football.", "vi": "Cậu ấy đang chơi bóng." },
+      { "en": "She is writing a letter.", "vi": "Cô ấy đang viết thư." },
+      { "en": "My father is driving a car.", "vi": "Bố đang lái xe." },
+      { "en": "The boy is running.", "vi": "Cậu bé đang chạy." },
+      { "en": "They are swimming.", "vi": "Họ đang bơi." },
+      { "en": "The cat is lying on the sofa.", "vi": "Mèo đang nằm trên ghế sofa." }
     ],
     "copy": [
-      "Viết quy tắc V-ing: play→playing, write→writing, run→running.",
-      "Chép 6 câu I am + động từ (V-ing)."
+      "Viết 4 quy tắc -ing: +ing · bỏ e · gấp đôi CVC · -ie→y+ing.",
+      "Chép bảng: write→writing, run→running, lie→lying, play→playing."
     ],
     "exercise": [
-      "1. I ___ ___ my homework.",
-      "2. I ___ ___ in my notebook.",
-      "3. I ___ ___ to music.",
-      "4. I ___ ___ to my friend.",
-      "5. I ___ ___ at the desk.",
-      "6. I ___ ___ English now.",
-      "7. Viết 2 câu: I am doing... / I am studying...",
-      "8. Chuyển: I study. → I am studying now."
+      "Bài 1 — Viết V-ing:",
+      "1. play",
+      "2. write",
+      "3. swim",
+      "4. run",
+      "5. sit",
+      "6. lie",
+      "7. make",
+      "8. study",
+      "Bài 2 — Chọn đúng:",
+      "9. She is ___ a letter. (writing / writeing)",
+      "10. They are ___ . (swimming / swiming)",
+      "Bài 3 — Sửa lỗi:",
+      "11. She is writeing…",
+      "12. He is runing…",
+      "D — Viết 3 câu thì hiện tại tiếp diễn dùng: write, swim, run (am/is/are + V-ing)."
     ],
     "answers": [
-      "1 am doing",
-      "2 am writing",
-      "3 am listening",
-      "4 am talking",
-      "5 am sitting",
-      "6 am studying",
-      "7 mẫu: I am doing homework. I am studying English.",
-      "8 I am studying now."
+      "B1: playing, writing, swimming, running, sitting, lying, making, studying",
+      "B2: 9 writing 10 swimming",
+      "B3: 11 writing 12 running",
+      "D: mẫu She is writing a letter."
     ],
-    "recall": "Nói 4 câu: I am doing... I am writing... I am listening... I am studying..."
+    "recall": "Đọc to 4 cặp: play→playing, write→writing, run→running, lie→lying."
   },
   {
     "day": 10,
     "week": 2,
-    "title": "He is doing...",
-    "aim": "Dùng is + động từ (V-ing) với he, she, it.",
-    "rule": "He/She/It + is + động từ (V-ing). Ví dụ: He is studying. She is cooking. It is raining. Chú ý: is không đổi, chỉ V thêm -ing.",
+    "title": "Phủ định và câu hỏi — hiện tại tiếp diễn",
+    "aim": "Làm câu phủ định: am/is/are + not + V-ing (isn't, aren't).\nĐặt câu hỏi Yes/No và Wh- (What, Where, Who, Why).\nTrả lời ngắn: Yes, I am. / No, she isn't.",
+    "rule": "Phủ định: S + am/is/are + not + V-ing. Hỏi: Am/Is/Are + S + V-ing? Wh- + am/is/are + S + V-ing?",
     "words": [
-      {
-        "en": "is doing",
-        "vi": "đang làm (he/she/it)"
-      },
-      {
-        "en": "cooking",
-        "vi": "đang nấu"
-      },
-      {
-        "en": "sleeping",
-        "vi": "đang ngủ"
-      },
-      {
-        "en": "eating",
-        "vi": "đang ăn"
-      },
-      {
-        "en": "cleaning",
-        "vi": "đang dọn"
-      },
-      {
-        "en": "waiting",
-        "vi": "đang đợi"
-      },
-      {
-        "en": "looking",
-        "vi": "đang nhìn"
-      }
+      { "en": "isn't", "vi": "không đang (he/she/it)" },
+      { "en": "aren't", "vi": "không đang (we/they)" },
+      { "en": "am not", "vi": "không đang (I)" },
+      { "en": "What", "vi": "cái gì" },
+      { "en": "Where", "vi": "ở đâu" },
+      { "en": "Who", "vi": "ai" },
+      { "en": "Why", "vi": "tại sao" }
     ],
     "listen": [
-      {
-        "en": "He is studying English.",
-        "vi": "Anh ấy đang học tiếng Anh."
-      },
-      {
-        "en": "She is cooking dinner.",
-        "vi": "Cô ấy đang nấu bữa tối."
-      },
-      {
-        "en": "He is sleeping now.",
-        "vi": "Anh ấy đang ngủ bây giờ."
-      },
-      {
-        "en": "She is eating lunch.",
-        "vi": "Cô ấy đang ăn trưa."
-      },
-      {
-        "en": "He is waiting for the bus.",
-        "vi": "Anh ấy đang đợi xe buýt."
-      },
-      {
-        "en": "She is looking at the book.",
-        "vi": "Cô ấy đang nhìn quyển sách."
-      }
+      { "en": "I am not sleeping.", "vi": "Tôi không đang ngủ." },
+      { "en": "She isn't cooking dinner.", "vi": "Cô ấy không đang nấu bữa tối." },
+      { "en": "Are you studying English?", "vi": "Bạn có đang học tiếng Anh không?" },
+      { "en": "Is she cooking dinner?", "vi": "Cô ấy có đang nấu không?" },
+      { "en": "What are you doing?", "vi": "Bạn đang làm gì?" },
+      { "en": "Yes, I am. / No, she isn't.", "vi": "Trả lời ngắn — không dùng do/don't." }
     ],
     "copy": [
-      "Viết bảng: He/She/It + is + động từ (V-ing).",
+      "Phủ định: S + am/is/are + not + V-ing (isn't, aren't).",
+      "Hỏi Yes/No: Am/Is/Are + S + V-ing? · Wh- + am/is/are + S + V-ing?",
       "Chép 6 câu nghe."
     ],
     "exercise": [
-      "1. He ___ ___ English.",
-      "2. She ___ ___ dinner.",
-      "3. He ___ ___ now.",
-      "4. She ___ ___ lunch.",
-      "5. He ___ ___ for the bus.",
-      "6. She ___ ___ at the book.",
-      "7. Dịch: Anh ấy đang học tiếng Anh.",
-      "8. Dịch: Cô ấy đang nấu bữa tối."
+      "Bài 1 — Phủ định:",
+      "1. She is reading. →",
+      "2. They are playing football. →",
+      "3. I am watching TV. →",
+      "Bài 2 — Câu hỏi Yes/No:",
+      "4. She is sleeping. →",
+      "5. They are swimming. →",
+      "6. He is doing homework. →",
+      "Bài 3 — Chọn:",
+      "7. ___ she watching TV? (Is/Do)",
+      "8. What ___ you doing? (are/is)",
+      "Bài 4 — Wh-:",
+      "9. ___ are you doing?",
+      "10. ___ is your mother going?",
+      "D — Viết hội thoại ngắn: 2 câu hỏi Yes/No + 2 Wh- + trả lời."
     ],
     "answers": [
-      "1 is studying",
-      "2 is cooking",
-      "3 is sleeping",
-      "4 is eating",
-      "5 is waiting",
-      "6 is looking",
-      "7 He is studying English.",
-      "8 She is cooking dinner."
+      "B1: 1 She isn't reading. 2 They aren't playing football. 3 I am not watching TV.",
+      "B2: 4 Is she sleeping? 5 Are they swimming? 6 Is he doing homework?",
+      "B3: 7 Is 8 are",
+      "B4: 9 What 10 Where",
+      "D: mẫu A: What are you doing now? B: I am doing my homework."
     ],
-    "recall": "Nói: He is studying... She is cooking... He is waiting..."
+    "recall": "Trả lời nhẩm: Are you studying? — Yes, I am. / No, I'm not."
   },
   {
     "day": 11,
     "week": 2,
-    "title": "They are doing...",
-    "aim": "Dùng are + động từ (V-ing) với you, we, they.",
-    "rule": "You/We/They + are + động từ (V-ing). Ví dụ: We are studying. They are playing. You are listening.",
+    "title": "now, right now, at the moment",
+    "aim": "Nhận biết dấu hiệu: now, right now, at the moment, Look!, Listen!, Be quiet!\nChia động từ đúng thì hiện tại tiếp diễn (Present Continuous) khi thấy các dấu hiệu này.",
+    "rule": "Thấy now / right now / at the moment / Look! / Listen! → nghĩ thì hiện tại tiếp diễn (Present Continuous): am/is/are + V-ing. Xem cả ý câu, không chỉ một từ.",
     "words": [
-      {
-        "en": "are doing",
-        "vi": "đang làm (you/we/they)"
-      },
-      {
-        "en": "swimming",
-        "vi": "đang bơi"
-      },
-      {
-        "en": "dancing",
-        "vi": "đang nhảy"
-      },
-      {
-        "en": "singing",
-        "vi": "đang hát"
-      },
-      {
-        "en": "laughing",
-        "vi": "đang cười"
-      },
-      {
-        "en": "learning",
-        "vi": "đang học"
-      },
-      {
-        "en": "practicing",
-        "vi": "đang luyện tập"
-      }
+      { "en": "now", "vi": "bây giờ" },
+      { "en": "right now", "vi": "ngay bây giờ" },
+      { "en": "at the moment", "vi": "vào lúc này" },
+      { "en": "Look!", "vi": "Nhìn kìa!" },
+      { "en": "Listen!", "vi": "Nghe này!" },
+      { "en": "Be quiet!", "vi": "Hãy im lặng!" }
     ],
     "listen": [
-      {
-        "en": "We are studying together.",
-        "vi": "Chúng tôi đang học cùng nhau."
-      },
-      {
-        "en": "They are playing games.",
-        "vi": "Họ đang chơi game."
-      },
-      {
-        "en": "You are listening to the teacher.",
-        "vi": "Bạn đang nghe cô giáo."
-      },
-      {
-        "en": "We are learning English.",
-        "vi": "Chúng tôi đang học tiếng Anh."
-      },
-      {
-        "en": "They are practicing football.",
-        "vi": "Họ đang luyện bóng."
-      },
-      {
-        "en": "We are laughing.",
-        "vi": "Chúng tôi đang cười."
-      }
+      { "en": "I am doing my homework now.", "vi": "Tôi đang làm bài tập bây giờ." },
+      { "en": "My sister is taking a shower at the moment.", "vi": "Chị/em gái đang tắm lúc này." },
+      { "en": "Look! The children are dancing.", "vi": "Nhìn kìa! Các em đang nhảy." },
+      { "en": "Listen! The birds are singing.", "vi": "Nghe này! Chim đang hát." },
+      { "en": "Be quiet! The baby is sleeping.", "vi": "Im lặng! Em bé đang ngủ." },
+      { "en": "They are playing basketball right now.", "vi": "Họ đang chơi bóng rổ ngay bây giờ." }
     ],
     "copy": [
-      "Viết bảng: You/We/They + are + động từ (V-ing).",
-      "Chép 6 câu nghe."
+      "Viết bảng dấu hiệu PC: now · right now · at the moment · Look! · Listen!",
+      "Chép 6 câu nghe — gạch dấu hiệu và V-ing."
     ],
     "exercise": [
-      "1. We ___ ___ together.",
-      "2. They ___ ___ games.",
-      "3. You ___ ___ to the teacher.",
-      "4. We ___ ___ English.",
-      "5. They ___ ___ football.",
-      "6. You ___ ___ now. (study)",
-      "7. Dịch: Họ đang chơi game.",
-      "8. Viết 2 câu: We are... / They are..."
+      "Bài 1 — Chia:",
+      "1. I ___ (study) English now.",
+      "2. She ___ (cook) at the moment.",
+      "3. Look! The boys ___ (play) football.",
+      "4. Listen! Someone ___ (sing).",
+      "5. Be quiet! The baby ___ (sleep).",
+      "Bài 2 — Chọn câu đúng:",
+      "6. A. They are playing now.",
+      "B. They are play now.",
+      "Bài 3 — Viết hoàn chỉnh:",
+      "7. I / do / homework / now.",
+      "8. Look! / The cat / run / in the garden.",
+      "D — 5 câu tình huống (em đang học Anh, mẹ nấu ăn, trời mưa…)."
     ],
     "answers": [
-      "1 are studying",
-      "2 are playing",
-      "3 are listening",
-      "4 are learning",
-      "5 are practicing",
-      "6 are studying",
-      "7 They are playing games.",
-      "8 mẫu: We are studying. They are laughing."
+      "B1: 1 am studying 2 is cooking 3 are playing 4 is singing 5 is sleeping",
+      "B2: 6 A",
+      "B3: 7 I am doing my homework now. 8 Look! The cat is running in the garden.",
+      "D: mẫu I am studying English now. · It is raining."
     ],
-    "recall": "Nói: We are studying... They are playing..."
+    "recall": "Nhìn quanh phòng, nói 2 câu có now hoặc at the moment."
   },
   {
     "day": 12,
     "week": 2,
-    "title": "Phủ định Present Continuous",
-    "aim": "Làm câu phủ định với am not / isn't / aren't + động từ (V-ing).",
-    "rule": "Phủ định: am not / is not (isn't) / are not (aren't) + động từ (V-ing). Ví dụ: I am not sleeping. She isn't studying. They aren't playing.",
+    "title": "PS vs PC — phân biệt hai thì",
+    "aim": "Phân biệt hiện tại đơn (Present Simple) — thói quen — và hiện tại tiếp diễn (Present Continuous) — đang xảy ra.\nChia động từ đúng theo dấu hiệu: every day / usually … và now / Look! …",
+    "rule": "Hiện tại đơn (PS): S + V(s/es) — always, usually, every day. Hiện tại tiếp diễn (PC): am/is/are + V-ing — now, at the moment, Look!",
     "words": [
-      {
-        "en": "isn't",
-        "vi": "không đang (he/she/it)"
-      },
-      {
-        "en": "aren't",
-        "vi": "không đang (you/we/they)"
-      },
-      {
-        "en": "am not",
-        "vi": "không đang (I)"
-      },
-      {
-        "en": "resting",
-        "vi": "đang nghỉ"
-      },
-      {
-        "en": "working",
-        "vi": "đang làm"
-      },
-      {
-        "en": "going",
-        "vi": "đang đi"
-      },
-      {
-        "en": "staying",
-        "vi": "đang ở lại"
-      }
+      { "en": "every day", "vi": "mỗi ngày" },
+      { "en": "usually", "vi": "thường" },
+      { "en": "often", "vi": "thường xuyên" },
+      { "en": "on Sundays", "vi": "vào Chủ nhật" },
+      { "en": "habit", "vi": "thói quen" },
+      { "en": "routine", "vi": "sinh hoạt hàng ngày" }
     ],
     "listen": [
-      {
-        "en": "I am not sleeping.",
-        "vi": "Tôi không đang ngủ."
-      },
-      {
-        "en": "She isn't studying now.",
-        "vi": "Cô ấy không đang học."
-      },
-      {
-        "en": "They aren't playing games.",
-        "vi": "Họ không đang chơi game."
-      },
-      {
-        "en": "He isn't working today.",
-        "vi": "Anh ấy không đang làm việc hôm nay."
-      },
-      {
-        "en": "We aren't going out.",
-        "vi": "Chúng tôi không đang đi ra ngoài."
-      },
-      {
-        "en": "You aren't listening.",
-        "vi": "Bạn không đang nghe."
-      }
+      { "en": "I go to school every day.", "vi": "PS — thói quen." },
+      { "en": "I am going to school now.", "vi": "PC — đang đi." },
+      { "en": "She watches TV every evening.", "vi": "PS." },
+      { "en": "She is watching TV now.", "vi": "PC." },
+      { "en": "They play badminton on Sundays.", "vi": "PS." },
+      { "en": "They are playing badminton at the moment.", "vi": "PC." }
     ],
     "copy": [
-      "Viết bảng phủ định: am not / isn't / aren't + động từ (V-ing).",
-      "Chép 6 câu phủ định nghe."
+      "Bảng so sánh: PS (every day…) vs PC (now…).",
+      "Chép 3 cặp câu đối chiếu trong phần Nghe."
     ],
     "exercise": [
-      "1. I ___ ___ sleeping.",
-      "2. She ___ ___ studying.",
-      "3. They ___ ___ playing.",
-      "4. He ___ ___ working.",
-      "5. Chuyển: She is cooking. → phủ định",
-      "6. Chuyển: They are playing. → phủ định",
-      "7. Dịch: Tôi không đang ngủ.",
-      "8. Dịch: Họ không đang chơi game."
+      "Bài 1 — Chia:",
+      "1. She usually ___ (go) to school by bike.",
+      "2. Look! The boys ___ (play) football.",
+      "3. My father ___ (watch) TV every evening.",
+      "4. I ___ (do) homework now.",
+      "5. Nam ___ (study) English every day.",
+      "6. Nam ___ (study) English at the moment.",
+      "7. We ___ (not/watch) TV now.",
+      "8. He ___ (not/like) coffee.",
+      "Bài 3 — Sửa lỗi:",
+      "9. They are play football now.",
+      "10. I am studying every morning.",
+      "D — Viết 6–8 câu: My Daily Routine and What I Am Doing Now (≥3 PS, ≥3 PC)."
     ],
     "answers": [
-      "1 am not",
-      "2 isn't",
-      "3 aren't",
-      "4 isn't",
-      "5 She isn't cooking.",
-      "6 They aren't playing.",
-      "7 I am not sleeping.",
-      "8 They aren't playing games."
+      "B1: 1 goes 2 are playing 3 watches 4 am doing 5 studies 6 is studying 7 are not watching 8 does not like",
+      "B3: 9 playing 10 study (hoặc đổi câu: I study every morning.)",
+      "D: có every day + now/at the moment."
     ],
-    "recall": "Nói 3 câu phủ định: I am not... She isn't... They aren't..."
+    "recall": "Nói 1 câu PS + 1 câu PC về việc học tiếng Anh."
   },
   {
     "day": 13,
     "week": 2,
-    "title": "Câu hỏi Present Continuous",
-    "aim": "Đặt câu hỏi Yes/No và Wh- với Present Continuous.",
-    "rule": "Yes/No: Am/Is/Are + chủ ngữ (S) + động từ (V-ing)? Wh-: What + am/is/are + chủ ngữ (S) + động từ (V-ing)? Ví dụ: Are you studying? What is she doing?",
+    "title": "Mô tả tranh · đọc A Busy Afternoon",
+    "aim": "Dùng thì hiện tại tiếp diễn (Present Continuous) mô tả hoạt động trong tranh (The mother is…).\nĐọc hiểu đoạn «A Busy Afternoon» và trả lời câu hỏi.",
+    "rule": "Mô tả tranh: The mother/father/boy/girl is + V-ing. Đọc: hỏi What is… doing? Where is…?",
     "words": [
-      {
-        "en": "What are you doing?",
-        "vi": "Bạn đang làm gì?"
-      },
-      {
-        "en": "Are you...?",
-        "vi": "Bạn có đang...?"
-      },
-      {
-        "en": "Is he...?",
-        "vi": "Anh ấy có đang...?"
-      },
-      {
-        "en": "happening",
-        "vi": "đang xảy ra"
-      },
-      {
-        "en": "going on",
-        "vi": "đang diễn ra"
-      },
-      {
-        "en": "busy",
-        "vi": "bận"
-      },
-      {
-        "en": "free",
-        "vi": "rảnh"
-      }
+      { "en": "draw a picture", "vi": "vẽ tranh" },
+      { "en": "do homework", "vi": "làm bài tập" },
+      { "en": "clean the room", "vi": "dọn phòng" },
+      { "en": "take photos", "vi": "chụp ảnh" },
+      { "en": "water the plants", "vi": "tưới cây" },
+      { "en": "read a newspaper", "vi": "đọc báo" },
+      { "en": "cartoon", "vi": "hoạt hình" }
     ],
     "listen": [
-      {
-        "en": "Are you studying?",
-        "vi": "Bạn có đang học không?"
-      },
-      {
-        "en": "Is she cooking?",
-        "vi": "Cô ấy có đang nấu không?"
-      },
-      {
-        "en": "What are you doing?",
-        "vi": "Bạn đang làm gì?"
-      },
-      {
-        "en": "What is he doing?",
-        "vi": "Anh ấy đang làm gì?"
-      },
-      {
-        "en": "Are they playing football?",
-        "vi": "Họ có đang chơi bóng không?"
-      },
-      {
-        "en": "Is it raining?",
-        "vi": "Trời có đang mưa không?"
-      }
+      { "en": "The mother is cooking dinner.", "vi": "Mẹ đang nấu bữa tối." },
+      { "en": "The father is reading a newspaper.", "vi": "Bố đang đọc báo." },
+      { "en": "Tom is doing his homework.", "vi": "Tom đang làm bài." },
+      { "en": "His sister is watching cartoons on TV.", "vi": "Em gái đang xem hoạt hình." },
+      { "en": "Their dog is sleeping under the table.", "vi": "Chó đang ngủ dưới bàn." },
+      { "en": "It is 4 p.m. now.", "vi": "Bây giờ là 4 giờ chiều." }
     ],
     "copy": [
-      "Viết mẫu: Am/Is/Are + chủ ngữ (S) + động từ (V-ing)? · What + am/is/are + chủ ngữ (S) + động từ (V-ing)?",
-      "Chép 6 câu hỏi nghe."
+      "Chép đoạn «A Busy Afternoon» (trong sách giáo viên / bài tập).",
+      "Viết 6 câu mô tả tranh gia đình (is/are + V-ing)."
     ],
     "exercise": [
-      "1. ___ you studying? (Are/Is)",
-      "2. ___ she cooking?",
-      "3. ___ they playing football?",
-      "4. What ___ he ___? (do → doing)",
-      "5. Trả lời: Are you studying? (Yes)",
-      "6. Trả lời: What are you doing? → I am studying.",
-      "7. Viết câu hỏi: Bạn đang làm gì?",
-      "8. Viết câu hỏi: Trời có đang mưa không?"
+      "A — Đọc «A Busy Afternoon», trả lời:",
+      "1. What time is it?",
+      "2. Where is Tom?",
+      "3. What is his mother doing?",
+      "4. What is his father reading?",
+      "5. What is Tom doing?",
+      "6. Is his sister watching cartoons?",
+      "7. Where is the dog sleeping?",
+      "8. Why is Tom staying at home today?",
+      "B — Viết ≥8 câu mô tả tranh (The mother is… / The children are…).",
+      "D — Viết 4 câu về nhà em lúc 4 p.m. (hiện tại tiếp diễn)."
     ],
     "answers": [
-      "1 Are",
-      "2 Is",
-      "3 Are",
-      "4 is, doing",
-      "5 Yes, I am.",
-      "6 I am studying.",
-      "7 What are you doing?",
-      "8 Is it raining?"
+      "A: 1 4 p.m.  2 at home  3 cooking dinner (in the kitchen)  4 a newspaper",
+      "5 doing homework (in his bedroom)  6 Yes  7 under the table  8 because it is raining",
+      "B/D: câu PC đúng cấu trúc."
     ],
-    "recall": "Hỏi phụ huynh: What are you doing? Are you busy?"
+    "recall": "Mô tả 3 người trong nhà em đang làm gì ngay bây giờ."
   },
   {
     "day": 14,
     "week": 2,
-    "title": "Kiểm tra tuần 2 — PS vs PC",
-    "aim": "Phân biệt Present Simple và Present Continuous. Kiểm tra 25 phút.",
-    "rule": "PS = thói quen/sự thật (every day). PC = đang làm now/at the moment. ≥ 14/20 ý là đạt.",
+    "title": "Kiểm tra tuần 2 — hiện tại tiếp diễn + PS vs PC",
+    "aim": "Kiểm tra tuần 6 (18/11–24/11): thì hiện tại tiếp diễn (Present Continuous) và so với hiện tại đơn (Present Simple).\nLàm bài 25–30 phút; ≥ 14/20 ý là đạt.",
+    "rule": "Ôn ngày 8–13. Hiện tại đơn (PS) = every day/usually. Hiện tại tiếp diễn (PC) = am/is/are + V-ing + now/Look!",
     "words": [
       {
         "en": "Ôn ngày 8–13",
@@ -1148,11 +922,22 @@
       "Không chép. Làm bài kiểm tra vào vở."
     ],
     "exercise": [
-      "A. Chọn PS hoặc PC, chia động từ (V) (8 điểm):",
-      "1. I ___ English every day. (study)  2. I ___ English now. (study)  3. She ___ to school every day. (go)  4. She ___ to school now. (go)",
-      "B. Phủ định PC (4 điểm): 5. He is working. →  6. They are playing. →",
-      "C. Câu hỏi (4 điểm): 7. ___ you studying?  8. What ___ she ___? (do)  9. Trả lời: Are you free? (No, I am studying.)  10. Trả lời: What is he doing?",
-      "D. PS vs PC — chọn đúng thì (4 điểm): 11. It ___ every summer. (rain/rains/is raining)  12. Look! It ___ now. (rain/rains/is raining)"
+      "A. Chọn hiện tại đơn hoặc hiện tại tiếp diễn, chia động từ (V) (8 điểm):",
+      "1. I ___ English every day. (study)",
+      "2. I ___ English now. (study)",
+      "3. She ___ to school every day. (go)",
+      "4. She ___ to school now. (go)",
+      "B. Phủ định hiện tại tiếp diễn (4 điểm):",
+      "5. He is working. →",
+      "6. They are playing. →",
+      "C. Câu hỏi (4 điểm):",
+      "7. ___ you studying?",
+      "8. What ___ she ___? (do)",
+      "9. Trả lời: Are you free? (No, I am studying.)",
+      "10. Trả lời: What is he doing?",
+      "D. Chọn đúng thì (4 điểm):",
+      "11. It ___ every summer. (rain / rains / is raining)",
+      "12. Look! It ___ now. (rain / rains / is raining)"
     ],
     "answers": [
       "A: 1 study  2 am studying  3 goes  4 is going",

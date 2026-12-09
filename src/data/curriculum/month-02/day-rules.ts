@@ -200,32 +200,132 @@ export const DAY_RULES: Record<number, RuleItem[]> = {
     { text: "Sai nhiều → ôn Tháng 1 d29–30 và ngày 1–5.", example: "Chép lại câu đúng 2 lần." },
   ],
   8: [
-    { text: "Present Continuous = am/is/are + động từ (V-ing).", example: "I am studying now." },
-    { text: "Dùng khi đang làm NGAY BÂY GIỜ.", example: "She is reading at the moment." },
+    {
+      text: "Thì hiện tại tiếp diễn (Present Continuous)",
+      example: "I am studying English now.",
+      exampleVi: "Tôi đang học tiếng Anh bây giờ.",
+      detail:
+        "Thì hiện tại tiếp diễn (Present Continuous) được sử dụng để diễn tả một hành động đang xảy ra tại thời điểm nói.",
+      examples: [
+        { en: "I am doing my homework.", vi: "Tôi đang làm bài tập." },
+        { en: "She is cooking dinner.", vi: "Cô ấy đang nấu bữa tối." },
+        { en: "They are playing football.", vi: "Họ đang chơi bóng đá." },
+      ],
+    },
+    {
+      text: "Câu khẳng định — công thức",
+      example: "I am reading a book.",
+      exampleVi: "Tôi đang đọc sách.",
+      detail: "S + am/is/are + V-ing",
+      table: {
+        headers: ["Chủ ngữ", "To be", "Ví dụ"],
+        rows: [
+          ["I", "am", "I am studying."],
+          ["He / She / It", "is", "She is cooking."],
+          ["You / We / They", "are", "They are playing football."],
+        ],
+      },
+      note: "Động từ chính luôn có đuôi **-ing**.",
+    },
   ],
   9: [
-    { text: "I am + động từ (V-ing).", example: "I am doing my homework." },
-    { text: "V-ing: write → writing, run → running.", example: "I am writing in my notebook." },
+    {
+      text: "Quy tắc thêm -ing (spelling)",
+      example: "write → writing, run → running",
+      table: {
+        headers: ["Quy tắc", "Ví dụ"],
+        rows: [
+          ["Thông thường: +ing", "play → playing, watch → watching"],
+          ["Kết -e: bỏ e", "make → making, dance → dancing (see → seeing)"],
+          ["CVC ngắn: gấp đôi phụ âm cuối", "run → running, sit → sitting, stop → stopping"],
+          ["-ie → y + ing", "lie → lying, die → dying, tie → tying"],
+        ],
+      },
+    },
   ],
   10: [
-    { text: "He / She / It + is + động từ (V-ing).", example: "He is studying." },
-    { text: "She is cooking dinner.", example: "Cô ấy đang nấu bữa tối." },
+    {
+      text: "Phủ định: S + am/is/are + not + V-ing",
+      example: "She isn't cooking dinner.",
+      exampleVi: "Cô ấy không đang nấu bữa tối.",
+      table: {
+        headers: ["Dạng đầy đủ", "Viết tắt"],
+        rows: [
+          ["is not", "isn't"],
+          ["are not", "aren't"],
+          ["am not", "(không viết tắt thông dụng)"],
+        ],
+      },
+    },
+    {
+      text: "Câu hỏi Yes/No và Wh-",
+      example: "What are you doing?",
+      exampleVi: "Bạn đang làm gì?",
+      detail: "**Am/Is/Are + S + V-ing?**\n**Wh-word + am/is/are + S + V-ing?**",
+      table: {
+        headers: ["Câu hỏi", "Trả lời Yes", "Trả lời No"],
+        rows: [
+          ["Are you reading?", "Yes, I am.", "No, I'm not."],
+          ["Is she cooking?", "Yes, she is.", "No, she isn't."],
+          ["Are they playing?", "Yes, they are.", "No, they aren't."],
+        ],
+      },
+      note: "Không trả lời Yes, I do cho câu hỏi PC.",
+    },
   ],
   11: [
-    { text: "You / We / They + are + động từ (V-ing).", example: "They are playing games." },
-    { text: "We are learning English.", example: "Chúng tôi đang học tiếng Anh." },
+    {
+      text: "Dấu hiệu nhận biết thì hiện tại tiếp diễn (Present Continuous)",
+      example: "I am studying now.",
+      table: {
+        headers: ["Dấu hiệu", "Nghĩa", "Ví dụ"],
+        rows: [
+          ["now", "bây giờ", "She is cooking now."],
+          ["right now", "ngay bây giờ", "They are playing right now."],
+          ["at the moment", "vào lúc này", "I am busy at the moment."],
+          ["Look! / Listen!", "nhìn / nghe", "Look! The dog is running."],
+        ],
+      },
+    },
   ],
   12: [
-    { text: "Phủ định: am not / isn't / aren't + động từ (V-ing).", example: "She isn't studying." },
-    { text: "They aren't playing.", example: "Họ không đang chơi." },
+    {
+      text: "So sánh Hiện tại đơn (Present Simple) và Hiện tại tiếp diễn (Present Continuous)",
+      example: "I play football every day. / I am playing football now.",
+      table: {
+        headers: ["", "Hiện tại đơn (Present Simple)", "Hiện tại tiếp diễn (Present Continuous)"],
+        rows: [
+          ["Cách dùng", "Thói quen, sự thật", "Hành động đang diễn ra"],
+          ["Công thức", "S + V(s/es)", "am/is/are + V-ing"],
+          ["Dấu hiệu", "every day, usually, often", "now, at the moment, Look!"],
+        ],
+      },
+      note: "Sai hay gặp: *She is play* → playing · *I am study every day* → I study every day.",
+    },
   ],
   13: [
-    { text: "Am/Is/Are + chủ ngữ (S) + động từ (V-ing)?", example: "Are you studying?" },
-    { text: "What is she doing?", example: "She is cooking." },
+    {
+      text: "Mô tả hoạt động trong tranh",
+      example: "The mother is cooking dinner.",
+      examples: [
+        { en: "The father is reading a newspaper.", vi: "Bố đang đọc báo." },
+        { en: "The children are playing in the garden.", vi: "Các em đang chơi trong vườn." },
+        { en: "The dog is sleeping under the table.", vi: "Chó đang ngủ dưới bàn." },
+      ],
+    },
+    {
+      text: "Đọc hiểu — A Busy Afternoon (tóm tắt)",
+      example: "What is Tom doing?",
+      detail:
+        "4 p.m. · Mother is cooking · Father is reading · Tom is doing homework · Sister is watching cartoons · Dog is sleeping · Today Tom stays home because it is raining.",
+    },
   ],
   14: [
-    { text: "PS = thói quen (every day). PC = now.", example: "I study every day. / I am studying now." },
-    { text: "Kiểm tra — ≥ 14/20 ý.", example: "Sai nhiều → ôn ngày 8, 12, 13." },
+    {
+      text: "Kiểm tra tuần 2 — hiện tại tiếp diễn (Present Continuous) + so với hiện tại đơn",
+      example: "≥ 14/20 ý là đạt.",
+    },
+    { text: "Sai nhiều → ôn ngày 8 (cấu trúc), 9 (-ing), 10 (hỏi), 12 (PS/PC).", example: "Chép lại câu đúng 2 lần." },
   ],
   15: [
     { text: "Past Simple = việc đã xong trong quá khứ.", example: "I studied yesterday." },
