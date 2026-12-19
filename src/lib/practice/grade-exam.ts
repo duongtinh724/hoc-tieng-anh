@@ -22,7 +22,7 @@ export interface ExamWritingBreakdown {
   structure: number;
   length: number;
   notes: string[];
-  rubric?: "intro" | "family" | "routine";
+  rubric?: "intro" | "family" | "routine" | "present";
 }
 
 export interface ExamSectionScore {
@@ -76,7 +76,7 @@ function matchesAccepted(value: string, accepted: string[]): boolean {
 }
 
 function roundScore(value: number): number {
-  return Math.round(value * 100) / 100;
+  return Math.round(value * 10000) / 10000;
 }
 
 /** Month 01 Week 3 — family / school / house (max 2.0). */
@@ -185,6 +185,69 @@ function gradeRoutineWriting(
   };
 }
 
+/** Đoạn thói quen + việc đang làm (max 1.0). */
+function gradePresentWriting(text: string): { earned: number; breakdown: ExamWritingBreakdown } {
+  const notes: string[] = [];
+  const lower = text.toLowerCase();
+  const words = countWords(text);
+  const sentences = text
+    .split(/[.!?]+/)
+    .map((item) => item.trim())
+    .filter(Boolean).length;
+
+  let info = 0.25;
+  const topicHits = [
+    /get up|wake up|breakfast|every day|usually|after school/.test(lower),
+    /\bnow\b|at the moment|right now|\bam\b.+\bing\b|\bis\b.+\bing\b/.test(lower),
+  ].filter(Boolean).length;
+  if (topicHits < 2) {
+    info = topicHits === 1 ? 0.12 : 0;
+    notes.push("Viết cả thói quen hằng ngày và việc đang làm bây giờ.");
+  }
+
+  let toBe = 0.35;
+  const hasSimple = /\b(usually|every day|after school|get up|go to school|study)\b/.test(lower);
+  const hasContinuous = /\b(am|is|are)\s+\w+ing\b/.test(lower);
+  if (!hasSimple) {
+    toBe -= 0.15;
+    notes.push("Thói quen dùng Present Simple (usually, every day…).");
+  }
+  if (!hasContinuous) {
+    toBe -= 0.15;
+    notes.push("Việc đang làm dùng Present Continuous (am/is/are + V-ing).");
+  }
+  toBe = roundScore(Math.max(0, toBe));
+
+  let articles = 0.2;
+  if (words < 20) {
+    articles = 0.08;
+    notes.push("Thêm từ vựng về buổi sáng, trường học hoặc việc đang làm.");
+  }
+
+  let structure = 0.2;
+  if (words < 40 || words > 60) {
+    structure = words >= 30 && words <= 80 ? 0.1 : 0;
+    notes.push(`Độ dài ${words} từ. Yêu cầu 40–60 từ.`);
+  } else if (sentences < 3) {
+    structure = 0.1;
+    notes.push("Nên viết thành nhiều câu ngắn.");
+  }
+
+  const earned = roundScore(info + toBe + articles + structure);
+  return {
+    earned,
+    breakdown: {
+      info,
+      toBe,
+      articles,
+      structure,
+      length: 0,
+      notes,
+      rubric: "present",
+    },
+  };
+}
+
 function gradeWriting(text: string): { earned: number; breakdown: ExamWritingBreakdown } {
   const notes: string[] = [];
   const lower = text.toLowerCase();
@@ -275,6 +338,9 @@ function displayCorrectAnswer(question: ExamQuestion, raw: string | string[] | u
     if (question.writingRubric === "routine") {
       return "Một câu đúng PS + trạng từ tần suất (always, usually, often…).";
     }
+    if (question.writingRubric === "present") {
+      return "Đoạn 40–60 từ: thói quen (Present Simple) và việc đang làm (Present Continuous).";
+    }
     return "Đoạn 40–60 từ: tên, tuổi, quê, nơi ở, gia đình, sở thích.";
   }
   if (question.options && typeof raw === "string") {
@@ -299,10 +365,14 @@ export function gradeExam(config: ExamExerciseConfig, state: ScreenState): ExamG
             ? gradeFamilyWriting(rawAnswer)
             : question.writingRubric === "routine"
               ? gradeRoutineWriting(rawAnswer, question.points)
-              : gradeWriting(rawAnswer);
+              : question.writingRubric === "present"
+                ? gradePresentWriting(rawAnswer)
+                : gradeWriting(rawAnswer);
         writing = graded.breakdown;
         earned =
-          question.writingRubric === "family" || question.writingRubric === "routine"
+          question.writingRubric === "family" ||
+          question.writingRubric === "routine" ||
+          question.writingRubric === "present"
             ? graded.earned
             : roundScore(graded.earned * question.points);
         correct = earned >= question.points * 0.6;

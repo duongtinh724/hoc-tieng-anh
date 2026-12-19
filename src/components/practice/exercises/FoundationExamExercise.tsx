@@ -30,7 +30,7 @@ function formatTime(seconds: number): string {
 }
 
 function formatScore(value: number): string {
-  return value.toFixed(2).replace(/\.00$/, "").replace(/(\.\d)0$/, "$1");
+  return value.toFixed(4).replace(/0+$/, "").replace(/\.$/, "");
 }
 
 function ExamVi({ text }: { text: string }) {
@@ -473,6 +473,13 @@ function ExamResults({
                 <li>have/has, there is/are, sở hữu: {formatScore(grade.writing.articles)} / 0.5</li>
                 <li>Trật tự từ và từ vựng: {formatScore(grade.writing.structure)} / 0.5</li>
               </>
+            ) : grade.writing.rubric === "present" ? (
+              <>
+                <li>Nội dung thói quen + việc đang làm: {formatScore(grade.writing.info)} / 0.25</li>
+                <li>Present Simple và Present Continuous: {formatScore(grade.writing.toBe)} / 0.35</li>
+                <li>Từ vựng: {formatScore(grade.writing.articles)} / 0.20</li>
+                <li>Độ dài 40–60 từ và câu rõ: {formatScore(grade.writing.structure)} / 0.20</li>
+              </>
             ) : (
               <>
                 <li>Personal information: {formatScore(grade.writing.info)} / 0.25</li>
@@ -527,7 +534,7 @@ function ExamResults({
       <section className="exam-recommend">
         <h3>Learning recommendations</h3>
         {grade.weakTopics.length === 0 ? (
-          <p>No weak areas on this paper. Review Days 1–13 once more before the next test.</p>
+          <p>No weak areas on this paper. Review the topics from this test once more before the next one.</p>
         ) : (
           <ul>
             {grade.weakTopics.map((topic) => (
