@@ -22,7 +22,7 @@ export interface ExamWritingBreakdown {
   structure: number;
   length: number;
   notes: string[];
-  rubric?: "intro" | "family" | "routine" | "present";
+  rubric?: "intro" | "family" | "routine" | "present" | "past";
 }
 
 export interface ExamSectionScore {
@@ -248,6 +248,68 @@ function gradePresentWriting(text: string): { earned: number; breakdown: ExamWri
   };
 }
 
+/** Đoạn cuối tuần / hôm qua ở quá khứ đơn (max 1.5). */
+function gradePastWriting(text: string): { earned: number; breakdown: ExamWritingBreakdown } {
+  const notes: string[] = [];
+  const lower = text.toLowerCase();
+  const words = countWords(text);
+  const sentences = text
+    .split(/[.!?]+/)
+    .map((item) => item.trim())
+    .filter(Boolean).length;
+
+  let info = 0.4;
+  const topicHits = [
+    /yesterday|last weekend|last week|saturday|sunday/.test(lower),
+    /\b(was|were)\b/.test(lower),
+    /\b\w+ed\b|\b(went|ate|saw|bought|wrote|came|had|did|played|cleaned|helped|watched)\b/.test(lower),
+  ].filter(Boolean).length;
+  if (topicHits < 3) {
+    info = topicHits === 2 ? 0.25 : topicHits === 1 ? 0.12 : 0;
+    notes.push("Viết về cuối tuần/hôm qua, có was/were và động từ quá khứ.");
+  }
+
+  let toBe = 0.6;
+  if (/\bdidn't went\b|\bdid went\b|\bdid saw\b|\bdidn't was\b|\bdid they were\b/.test(lower)) {
+    toBe -= 0.3;
+    notes.push("Sau did/didn't dùng động từ nguyên mẫu. Không dùng did với was/were.");
+  }
+  if (!/\b(was|were|went|played|cleaned|helped|watched|studied|visited)\b/.test(lower)) {
+    toBe -= 0.2;
+    notes.push("Dùng dạng quá khứ: was/were hoặc V2/V-ed.");
+  }
+  toBe = roundScore(Math.max(0, toBe));
+
+  let articles = 0.3;
+  if (words < 20) {
+    articles = 0.1;
+    notes.push("Thêm từ về buổi sáng, buổi chiều hoặc cảm xúc.");
+  }
+
+  let structure = 0.2;
+  if (words < 40 || words > 50) {
+    structure = words >= 30 && words <= 70 ? 0.1 : 0;
+    notes.push(`Độ dài ${words} từ. Yêu cầu 40–50 từ.`);
+  } else if (sentences < 3) {
+    structure = 0.1;
+    notes.push("Nên viết thành nhiều câu ngắn.");
+  }
+
+  const earned = roundScore(info + toBe + articles + structure);
+  return {
+    earned,
+    breakdown: {
+      info,
+      toBe,
+      articles,
+      structure,
+      length: 0,
+      notes,
+      rubric: "past",
+    },
+  };
+}
+
 function gradeWriting(text: string): { earned: number; breakdown: ExamWritingBreakdown } {
   const notes: string[] = [];
   const lower = text.toLowerCase();
@@ -341,6 +403,9 @@ function displayCorrectAnswer(question: ExamQuestion, raw: string | string[] | u
     if (question.writingRubric === "present") {
       return "Đoạn 40–60 từ: thói quen (Present Simple) và việc đang làm (Present Continuous).";
     }
+    if (question.writingRubric === "past") {
+      return "Đoạn 40–50 từ: was/were và ít nhất 3 động từ quá khứ.";
+    }
     return "Đoạn 40–60 từ: tên, tuổi, quê, nơi ở, gia đình, sở thích.";
   }
   if (question.options && typeof raw === "string") {
@@ -367,12 +432,15 @@ export function gradeExam(config: ExamExerciseConfig, state: ScreenState): ExamG
               ? gradeRoutineWriting(rawAnswer, question.points)
               : question.writingRubric === "present"
                 ? gradePresentWriting(rawAnswer)
-                : gradeWriting(rawAnswer);
+                : question.writingRubric === "past"
+                  ? gradePastWriting(rawAnswer)
+                  : gradeWriting(rawAnswer);
         writing = graded.breakdown;
         earned =
           question.writingRubric === "family" ||
           question.writingRubric === "routine" ||
-          question.writingRubric === "present"
+          question.writingRubric === "present" ||
+          question.writingRubric === "past"
             ? graded.earned
             : roundScore(graded.earned * question.points);
         correct = earned >= question.points * 0.6;

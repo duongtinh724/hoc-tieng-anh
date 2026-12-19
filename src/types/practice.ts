@@ -299,7 +299,7 @@ export interface ExamQuestion {
   options?: ExamChoice[];
   passageId?: string;
   /** Optional auto-marking rubric for writing questions. */
-  writingRubric?: "intro" | "family" | "routine" | "present";
+  writingRubric?: "intro" | "family" | "routine" | "present" | "past";
   writingWordRange?: { min: number; max: number };
   writingPlaceholder?: string;
 }

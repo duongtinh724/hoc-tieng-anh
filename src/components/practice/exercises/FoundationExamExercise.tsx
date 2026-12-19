@@ -480,6 +480,13 @@ function ExamResults({
                 <li>Từ vựng: {formatScore(grade.writing.articles)} / 0.20</li>
                 <li>Độ dài 40–60 từ và câu rõ: {formatScore(grade.writing.structure)} / 0.20</li>
               </>
+            ) : grade.writing.rubric === "past" ? (
+              <>
+                <li>Nội dung cuối tuần / hôm qua: {formatScore(grade.writing.info)} / 0.4</li>
+                <li>Was/were và động từ quá khứ: {formatScore(grade.writing.toBe)} / 0.6</li>
+                <li>Từ vựng: {formatScore(grade.writing.articles)} / 0.3</li>
+                <li>Độ dài 40–50 từ và câu rõ: {formatScore(grade.writing.structure)} / 0.2</li>
+              </>
             ) : (
               <>
                 <li>Personal information: {formatScore(grade.writing.info)} / 0.25</li>

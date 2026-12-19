@@ -42,6 +42,13 @@ import { practiceDay11 as practiceDay11M02 } from "@/data/practice/month-02/day-
 import { practiceDay12 as practiceDay12M02 } from "@/data/practice/month-02/day-12";
 import { practiceDay13 as practiceDay13M02 } from "@/data/practice/month-02/day-13";
 import { practiceDay14 as practiceDay14M02 } from "@/data/practice/month-02/day-14";
+import { practiceDay15 as practiceDay15M02 } from "@/data/practice/month-02/day-15";
+import { practiceDay16 as practiceDay16M02 } from "@/data/practice/month-02/day-16";
+import { practiceDay17 as practiceDay17M02 } from "@/data/practice/month-02/day-17";
+import { practiceDay18 as practiceDay18M02 } from "@/data/practice/month-02/day-18";
+import { practiceDay19 as practiceDay19M02 } from "@/data/practice/month-02/day-19";
+import { practiceDay20 as practiceDay20M02 } from "@/data/practice/month-02/day-20";
+import { practiceDay21 as practiceDay21M02 } from "@/data/practice/month-02/day-21";
 import type { PracticeLesson } from "@/types/practice";
 import { normalizePracticeScreen } from "@/lib/practice/normalize-practice-screen";
 
@@ -90,6 +97,13 @@ const PRACTICE_LESSONS: Record<string, PracticeLesson> = {
   "2-12": practiceDay12M02,
   "2-13": practiceDay13M02,
   "2-14": practiceDay14M02,
+  "2-15": practiceDay15M02,
+  "2-16": practiceDay16M02,
+  "2-17": practiceDay17M02,
+  "2-18": practiceDay18M02,
+  "2-19": practiceDay19M02,
+  "2-20": practiceDay20M02,
+  "2-21": practiceDay21M02,
 };
 
 export function getPracticeLesson(

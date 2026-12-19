@@ -951,587 +951,330 @@
   {
     "day": 15,
     "week": 3,
-    "title": "Past Simple là gì",
-    "aim": "Hiểu Past Simple dùng cho hành động đã xảy ra trong quá khứ.",
-    "rule": "Past Simple = quá khứ đơn. Dùng khi việc đã XONG trong quá khứ. Dấu hiệu: yesterday, last week, ago, in 2020.",
+    "title": "Quá khứ đơn — Was/were: khẳng định, phủ định, câu hỏi",
+    "aim": "Hiểu cách sử dụng was và were.\nBiết đặt câu khẳng định, phủ định và nghi vấn.\nBiết trả lời câu hỏi Yes/No.\nVận dụng vào các tình huống giao tiếp đơn giản.",
+    "rule": "Was/were là quá khứ của am/is/are. I/he/she/it → was. You/we/they → were. Khẳng định: S + was/were + ... Phủ định: S + was/were + not + ... (wasn't / weren't). Câu hỏi: Was/Were + S + ...? Trả lời: Yes, S + was/were. / No, S + wasn't/weren't. Were you...? → Yes, I was. / No, I wasn't.",
     "words": [
-      {
-        "en": "yesterday",
-        "vi": "hôm qua"
-      },
-      {
-        "en": "last week",
-        "vi": "tuần trước"
-      },
-      {
-        "en": "ago",
-        "vi": "cách đây"
-      },
-      {
-        "en": "past",
-        "vi": "quá khứ"
-      },
-      {
-        "en": "finished",
-        "vi": "đã xong"
-      },
-      {
-        "en": "happened",
-        "vi": "đã xảy ra"
-      },
-      {
-        "en": "last night",
-        "vi": "tối qua"
-      }
+      { "en": "was", "vi": "đã là/ở (I/he/she/it)" },
+      { "en": "were", "vi": "đã là/ở (you/we/they)" },
+      { "en": "wasn't", "vi": "không phải/không ở" },
+      { "en": "weren't", "vi": "không phải (số nhiều)" },
+      { "en": "tired", "vi": "mệt" }
     ],
     "listen": [
-      {
-        "en": "I studied English yesterday.",
-        "vi": "Tôi đã học tiếng Anh hôm qua."
-      },
-      {
-        "en": "She went to school last week.",
-        "vi": "Cô ấy đã đi học tuần trước."
-      },
-      {
-        "en": "They played football yesterday.",
-        "vi": "Họ đã chơi bóng hôm qua."
-      },
-      {
-        "en": "He watched TV last night.",
-        "vi": "Anh ấy đã xem TV tối qua."
-      },
-      {
-        "en": "We lived in Hanoi two years ago.",
-        "vi": "Chúng tôi sống ở Hà Nội 2 năm trước."
-      },
-      {
-        "en": "It happened last month.",
-        "vi": "Việc đó xảy ra tháng trước."
-      }
+      { "en": "I was tired yesterday.", "vi": "Tôi đã mệt hôm qua." },
+      { "en": "She was at home.", "vi": "Cô ấy đã ở nhà." },
+      { "en": "We were busy yesterday.", "vi": "Chúng tôi đã bận hôm qua." },
+      { "en": "They weren't busy.", "vi": "Họ đã không bận." },
+      { "en": "Was he at home yesterday?", "vi": "Hôm qua anh ấy có ở nhà không?" },
+      { "en": "Were you tired yesterday? Yes, I was.", "vi": "Hôm qua bạn có mệt không? Có." }
     ],
     "copy": [
-      "Viết bảng: Past Simple = đã xảy ra, đã xong. Dấu hiệu: yesterday, last..., ago.",
-      "Chép 6 câu nghe."
+      "Viết bảng hiện tại → quá khứ: I am → I was · He/She/It is → was · You/We/They are → were.",
+      "Viết 3 công thức: S + was/were + ... · S + was/were + not + ... · Was/Were + S + ...?",
+      "Viết tắt: was not = wasn't · were not = weren't. Were you...? → Yes, I was. / No, I wasn't.",
+      "Chép dấu hiệu: yesterday, last night/week/month/year, two days ago, a week ago, in 2020.",
+      "Chép 6 câu phần Nghe."
     ],
     "exercise": [
-      "1. I ___ English yesterday. (study → studied)",
-      "2. She ___ to school last week. (go → went)",
-      "3. They ___ football yesterday. (play → played)",
-      "4. He ___ TV last night. (watch → watched)",
-      "5. Dịch: Tôi đã học tiếng Anh hôm qua.",
-      "6. Dịch: Họ đã chơi bóng hôm qua.",
-      "7. Viết 2 câu với yesterday.",
-      "8. Viết 1 câu với last week."
+      "Bài 1 — Chọn đáp án đúng:",
+      "1. I ___ at home yesterday. (am / is / was / were)",
+      "2. They ___ happy last night. (was / were / is / are)",
+      "3. She ___ at school yesterday. (were / was / are / am)",
+      "4. We ___ not busy yesterday. (was / is / were / am)",
+      "5. ___ you tired yesterday? (Was / Were / Are / Is)",
+      "6. He ___ a student last year. (were / are / was / am)",
+      "7. My parents ___ at home last Sunday. (was / were / is / am)",
+      "8. Was she happy? – No, she ___. (was / were / wasn't / weren't)",
+      "Bài 2 — Chuyển đổi câu:",
+      "9. She was happy yesterday. → phủ định",
+      "10. They were at school. → phủ định",
+      "11. He was tired last night. → nghi vấn",
+      "12. You were busy yesterday. → nghi vấn",
+      "13. I was a student in 2020. → phủ định",
+      "Bài 3 — Dịch Việt – Anh:",
+      "14. Tôi đã ở nhà hôm qua.",
+      "15. Cô ấy đã rất vui tuần trước.",
+      "16. Chúng tôi đã không bận hôm qua.",
+      "17. Họ có ở trường hôm qua không?",
+      "18. Anh ấy đã không mệt tối qua.",
+      "19. Bạn có ở nhà tối qua không?"
     ],
     "answers": [
-      "1 studied",
-      "2 went",
-      "3 played",
-      "4 watched",
-      "5 I studied English yesterday.",
-      "6 They played football yesterday.",
-      "7 mẫu: I studied yesterday. I played games yesterday.",
-      "8 I went to school last week."
+      "B1: 1 was  2 were  3 was  4 were  5 Were  6 was  7 were  8 wasn't",
+      "B2: 9 She wasn't happy yesterday.  10 They weren't at school.  11 Was he tired last night?  12 Were you busy yesterday?  13 I wasn't a student in 2020.",
+      "B3: 14 I was at home yesterday.  15 She was very happy last week.  16 We weren't busy yesterday.  17 Were they at school yesterday?  18 He wasn't tired last night.  19 Were you at home last night?"
     ],
-    "recall": "Nói 2 việc hôm qua: Yesterday I studied... Yesterday I played..."
+    "recall": "Che vở: was/were theo chủ ngữ · S + was/were · wasn't/weren't · Was/Were + S? · Yes, I was. / No, I wasn't."
   },
   {
     "day": 16,
     "week": 3,
-    "title": "Động từ (V) có quy tắc: -ed",
-    "aim": "Chia động từ (V) có quy tắc sang dạng quá khứ với -ed.",
-    "rule": "Regular verbs: thêm -ed. play → played, work → worked. Đuôi -e: thêm d (live → lived). Đuôi ngắn gấp đôi: stop → stopped. -y (có phụ âm): study → studied.",
+    "title": "Quá khứ đơn — Động từ có quy tắc thêm -ed; cách viết cơ bản",
+    "aim": "Hiểu động từ có quy tắc trong quá khứ đơn.\nBiết thêm -ed / -d vào động từ.\nNắm 4 quy tắc viết cơ bản, kể cả nguyên âm + y và CVC.\nNhận biết động từ nguyên mẫu và dạng quá khứ.\nDùng V-ed trong câu khẳng định.",
+    "rule": "Động từ có quy tắc: thường thêm -ed. Kết thúc -e: thêm -d. Phụ âm + y: đổi y thành ied. Nguyên âm + y: giữ y + ed. Một số động từ CVC ngắn: gấp đôi phụ âm cuối. Không phải mọi CVC đều gấp đôi: open → opened, visit → visited. Câu khẳng định: S + V-ed.",
     "words": [
-      {
-        "en": "played",
-        "vi": "đã chơi"
-      },
-      {
-        "en": "worked",
-        "vi": "đã làm việc"
-      },
-      {
-        "en": "studied",
-        "vi": "đã học"
-      },
-      {
-        "en": "lived",
-        "vi": "đã sống"
-      },
-      {
-        "en": "stopped",
-        "vi": "đã dừng"
-      },
-      {
-        "en": "visited",
-        "vi": "đã thăm"
-      },
-      {
-        "en": "cleaned",
-        "vi": "đã dọn"
-      }
+      { "en": "worked", "vi": "đã làm việc" },
+      { "en": "lived", "vi": "đã sống" },
+      { "en": "studied", "vi": "đã học" },
+      { "en": "played", "vi": "đã chơi" },
+      { "en": "stopped", "vi": "đã dừng" }
     ],
     "listen": [
-      {
-        "en": "I played football yesterday.",
-        "vi": "Tôi đã chơi bóng hôm qua."
-      },
-      {
-        "en": "She worked hard last week.",
-        "vi": "Cô ấy đã làm việc chăm tuần trước."
-      },
-      {
-        "en": "We studied English.",
-        "vi": "Chúng tôi đã học tiếng Anh."
-      },
-      {
-        "en": "They lived in Hanoi.",
-        "vi": "Họ đã sống ở Hà Nội."
-      },
-      {
-        "en": "He stopped at the door.",
-        "vi": "Anh ấy đã dừng ở cửa."
-      },
-      {
-        "en": "I visited my friend.",
-        "vi": "Tôi đã thăm bạn tôi."
-      }
+      { "en": "I worked yesterday.", "vi": "Tôi đã làm việc hôm qua." },
+      { "en": "She played badminton.", "vi": "Cô ấy đã chơi cầu lông." },
+      { "en": "He watched TV last night.", "vi": "Anh ấy đã xem TV tối qua." },
+      { "en": "They visited their grandparents.", "vi": "Họ đã thăm ông bà." },
+      { "en": "I lived in Hanoi in 2020.", "vi": "Tôi đã sống ở Hà Nội năm 2020." },
+      { "en": "She studied English yesterday.", "vi": "Hôm qua cô ấy đã học tiếng Anh." }
     ],
     "copy": [
-      "Viết bảng: play→played, study→studied, live→lived, stop→stopped.",
-      "Chép 6 câu nghe."
+      "Viết 4 quy tắc: +ed · kết -e thêm d · phụ âm+y → ied · CVC gấp đôi.",
+      "Ghi chú: nguyên âm + y giữ y (play → played). open → opened, visit → visited (không gấp đôi).",
+      "Chép bảng: work→worked, live→lived, study→studied, play→played, stop→stopped.",
+      "Chép 6 câu phần Nghe. Gạch đuôi -ed / -d / -ied."
     ],
     "exercise": [
-      "1. I ___ football yesterday. (play)",
-      "2. She ___ hard. (work)",
-      "3. We ___ English. (study)",
-      "4. They ___ in Hanoi. (live)",
-      "5. He ___ at the door. (stop)",
-      "6. I ___ my friend. (visit)",
-      "7. Chuyển: clean → quá khứ",
-      "8. Viết 2 câu với played / studied."
+      "Bài 1 — Chọn đáp án đúng:",
+      "1. I ___ English yesterday. (study / studied / studyed)",
+      "2. She ___ TV last night. (watch / watched / watchied)",
+      "3. They ___ in Hanoi in 2020. (lived / liveed / living)",
+      "4. He ___ at 5 p.m. yesterday. (stoped / stopped / stopied)",
+      "Bài 2 — Chia động từ trong ngoặc:",
+      "5. I ___ (work) yesterday.",
+      "6. My mother ___ (cook) dinner last night.",
+      "7. He ___ (study) English last week.",
+      "8. We ___ (visit) our grandparents last Sunday.",
+      "9. She ___ (stop) working at 6 p.m.",
+      "10. They ___ (play) badminton two days ago.",
+      "Bài 3 — Viết dạng quá khứ: carry, dance, open, enjoy, plan.",
+      "D — Viết 5–7 câu về ngày hôm qua, dùng động từ: wake up, work, study, cook, watch, play, clean, listen."
     ],
     "answers": [
-      "1 played",
-      "2 worked",
-      "3 studied",
-      "4 lived",
-      "5 stopped",
-      "6 visited",
-      "7 cleaned",
-      "8 mẫu: I played football. I studied English."
+      "B1: 1 studied  2 watched  3 lived  4 stopped",
+      "B2: 5 worked  6 cooked  7 studied  8 visited  9 stopped  10 played",
+      "B3: carried, danced, opened, enjoyed, planned",
+      "D: mẫu Yesterday, I woke up at 7 a.m. I worked in the morning. I studied English in the evening. I watched TV after dinner."
     ],
-    "recall": "Nói 3 động từ (V) quá khứ: played, worked, studied."
+    "recall": "Nói 4 quy tắc -ed và 5 cặp: work-worked, live-lived, study-studied, play-played, stop-stopped."
   },
   {
     "day": 17,
     "week": 3,
-    "title": "Động từ (V) bất quy tắc",
-    "aim": "Học 7 động từ (V) bất quy tắc thường gặp trong đề thi.",
-    "rule": "Irregular verbs: không thêm -ed, đổi dạng. go→went, eat→ate, see→saw, come→came, get→got, have→had, do→did. Phải học thuộc.",
+    "title": "Quá khứ đơn — Động từ bất quy tắc thông dụng",
+    "aim": "Phân biệt động từ có quy tắc và bất quy tắc.\nNhớ các động từ bất quy tắc thường gặp, học theo nhóm nhỏ.\nDùng V2 trong câu khẳng định.",
+    "rule": "Động từ bất quy tắc không thêm -ed theo quy tắc thường. Câu khẳng định dùng V2: go→went, eat→ate, see→saw. Học theo nhóm, ôn lặp lại.",
     "words": [
-      {
-        "en": "went",
-        "vi": "đã đi"
-      },
-      {
-        "en": "ate",
-        "vi": "đã ăn"
-      },
-      {
-        "en": "saw",
-        "vi": "đã thấy"
-      },
-      {
-        "en": "came",
-        "vi": "đã đến"
-      },
-      {
-        "en": "got",
-        "vi": "đã nhận/được"
-      },
-      {
-        "en": "had",
-        "vi": "đã có"
-      },
-      {
-        "en": "did",
-        "vi": "đã làm"
-      }
+      { "en": "went", "vi": "đã đi" },
+      { "en": "ate", "vi": "đã ăn" },
+      { "en": "saw", "vi": "đã thấy" },
+      { "en": "bought", "vi": "đã mua" },
+      { "en": "wrote", "vi": "đã viết" }
     ],
     "listen": [
-      {
-        "en": "I went to school yesterday.",
-        "vi": "Tôi đã đi học hôm qua."
-      },
-      {
-        "en": "She ate breakfast at 6.",
-        "vi": "Cô ấy đã ăn sáng lúc 6."
-      },
-      {
-        "en": "We saw a film last night.",
-        "vi": "Chúng tôi đã xem phim tối qua."
-      },
-      {
-        "en": "He came home late.",
-        "vi": "Anh ấy đã về nhà muộn."
-      },
-      {
-        "en": "They got good marks.",
-        "vi": "Họ được điểm tốt."
-      },
-      {
-        "en": "I had a test yesterday.",
-        "vi": "Tôi đã có bài kiểm tra hôm qua."
-      }
+      { "en": "I went to school yesterday.", "vi": "Tôi đã đi học hôm qua." },
+      { "en": "She ate noodles for breakfast.", "vi": "Cô ấy đã ăn mì lúc sáng." },
+      { "en": "We saw a film last night.", "vi": "Chúng tôi đã xem phim tối qua." },
+      { "en": "He bought a new book.", "vi": "Anh ấy đã mua một quyển sách mới." },
+      { "en": "My parents came home late.", "vi": "Bố mẹ tôi về nhà muộn." },
+      { "en": "Nam wrote a letter two days ago.", "vi": "Nam đã viết thư hai ngày trước." }
     ],
     "copy": [
-      "Viết bảng 7 cặp: go-went, eat-ate, see-saw, come-came, get-got, have-had, do-did.",
-      "Chép 6 câu nghe."
+      "Viết 4 nhóm: giữ nguyên · đổi nguyên âm · đổi rõ · -ought/-t.",
+      "Chép: go-went, have-had, see-saw, buy-bought, write-wrote, eat-ate, come-came.",
+      "Chép 6 câu phần Nghe."
     ],
     "exercise": [
-      "1. I ___ to school yesterday. (go)",
-      "2. She ___ breakfast at 6. (eat)",
-      "3. We ___ a film. (see)",
-      "4. He ___ home late. (come)",
-      "5. They ___ good marks. (get)",
-      "6. I ___ a test yesterday. (have)",
-      "7. Nối: go→went, eat→ate, see→saw",
-      "8. Viết 2 câu với went và ate."
+      "Bài 1 — Viết V2:",
+      "1. go → ___",
+      "2. have → ___",
+      "3. see → ___",
+      "4. buy → ___",
+      "5. eat → ___",
+      "Bài 2 — Điền động từ:",
+      "6. I ___ (eat) noodles for breakfast yesterday.",
+      "7. My parents ___ (come) home late last night.",
+      "8. He ___ (write) a letter two days ago.",
+      "Bài 3 — Viết V1: went, saw, bought, took, slept.",
+      "D — Viết 6 câu quá khứ, dùng ít nhất 4 động từ bất quy tắc."
     ],
     "answers": [
-      "1 went",
-      "2 ate",
-      "3 saw",
-      "4 came",
-      "5 got",
-      "6 had",
-      "7 đúng nếu nối đủ 3 cặp",
-      "8 mẫu: I went to school. She ate breakfast."
+      "B1: 1 went  2 had  3 saw  4 bought  5 ate",
+      "B2: 6 ate  7 came  8 wrote",
+      "B3: go, see, buy, take, sleep",
+      "D: mẫu I went to school yesterday. I ate breakfast at 6."
     ],
-    "recall": "Đọc to bảng 7 cặp động từ (V) bất quy tắc không nhìn vở."
+    "recall": "Che cột V2, nói: go-went, eat-ate, see-saw, buy-bought, write-wrote."
   },
   {
     "day": 18,
     "week": 3,
-    "title": "Was / Were",
-    "aim": "Dùng was/were (quá khứ của động từ to be (V tobe): am/is/are) trong Past Simple.",
-    "rule": "Động từ to be (V tobe) quá khứ: I/He/She/It → was. You/We/They → were. Phủ định: wasn't / weren't. Ví dụ: I was tired. They were happy. She was at home.",
+    "title": "Quá khứ đơn — Did/didn't — câu hỏi và phủ định",
+    "aim": "Viết câu phủ định với didn't.\nĐặt câu hỏi với Did.\nKhông dùng V2 sau did/didn't.",
+    "rule": "Khẳng định: S + V2. Phủ định: S + didn't + V nguyên mẫu. Câu hỏi: Did + S + V nguyên mẫu? Sau did/didn't không dùng went, played…",
     "words": [
-      {
-        "en": "was",
-        "vi": "đã là/ở (I/he/she/it)"
-      },
-      {
-        "en": "were",
-        "vi": "đã là/ở (you/we/they)"
-      },
-      {
-        "en": "wasn't",
-        "vi": "không phải/không ở (quá khứ)"
-      },
-      {
-        "en": "weren't",
-        "vi": "không phải (quá khứ, số nhiều)"
-      },
-      {
-        "en": "tired",
-        "vi": "mệt"
-      },
-      {
-        "en": "happy",
-        "vi": "vui"
-      },
-      {
-        "en": "at home",
-        "vi": "ở nhà"
-      }
+      { "en": "did", "vi": "trợ động từ quá khứ (hỏi)" },
+      { "en": "didn't", "vi": "không (quá khứ)" },
+      { "en": "Did you...?", "vi": "Bạn có đã...?" },
+      { "en": "Yes, I did.", "vi": "Có." },
+      { "en": "No, I didn't.", "vi": "Không." }
     ],
     "listen": [
-      {
-        "en": "I was tired yesterday.",
-        "vi": "Tôi mệt hôm qua."
-      },
-      {
-        "en": "She was at home.",
-        "vi": "Cô ấy ở nhà."
-      },
-      {
-        "en": "They were happy.",
-        "vi": "Họ vui."
-      },
-      {
-        "en": "We were students last year.",
-        "vi": "Năm ngoái chúng tôi là học sinh."
-      },
-      {
-        "en": "He wasn't at school.",
-        "vi": "Anh ấy không ở trường."
-      },
-      {
-        "en": "You were late.",
-        "vi": "Bạn đã đến muộn."
-      }
+      { "en": "She went to school.", "vi": "Cô ấy đã đi học." },
+      { "en": "She didn't go to school.", "vi": "Cô ấy không đi học." },
+      { "en": "Did she go to school?", "vi": "Cô ấy có đi học không?" },
+      { "en": "Yes, she did.", "vi": "Có." },
+      { "en": "Did you do your homework last night?", "vi": "Tối qua bạn có làm bài không?" },
+      { "en": "They didn't visit their aunt.", "vi": "Họ không thăm dì." }
     ],
     "copy": [
-      "Viết bảng: I/he/she/it → was · you/we/they → were.",
-      "Chép 6 câu nghe."
+      "Viết 3 dạng: S + V2 · S + didn't + V1 · Did + S + V1?",
+      "Ghi nhớ: sau did/didn't động từ về nguyên mẫu.",
+      "Chép 6 câu phần Nghe."
     ],
     "exercise": [
-      "1. I ___ tired yesterday.",
-      "2. She ___ at home.",
-      "3. They ___ happy.",
-      "4. We ___ students last year.",
-      "5. He ___ at school. (phủ định)",
-      "6. You ___ late.",
-      "7. Dịch: Tôi mệt hôm qua.",
-      "8. Dịch: Họ vui."
+      "Bài 1 — Chọn đáp án đúng:",
+      "1. He ___ go to school yesterday. (doesn't / didn't / isn't)",
+      "2. Did you ___ your homework last night? (did / do / does)",
+      "Bài 2 — Sửa lỗi:",
+      "3. She didn't went to the market.",
+      "4. Did he watched TV yesterday?",
+      "Bài 3 — Chuyển câu:",
+      "5. They visited their aunt. → phủ định",
+      "6. You bought a new book. → câu hỏi Yes/No",
+      "7. Did she call you yesterday? (No)",
+      "D — Viết 5 câu hỏi Did và tự trả lời ngắn."
     ],
     "answers": [
-      "1 was",
-      "2 was",
-      "3 were",
-      "4 were",
-      "5 wasn't",
-      "6 were",
-      "7 I was tired yesterday.",
-      "8 They were happy."
+      "B1: 1 didn't  2 do",
+      "B2: 3 She didn't go to the market.  4 Did he watch TV yesterday?",
+      "B3: 5 They didn't visit their aunt.  6 Did you buy a new book?  7 No, she didn't.",
+      "D: mẫu Did you study yesterday? Yes, I did."
     ],
-    "recall": "Nói: I was tired. They were happy. She was at home."
+    "recall": "Nói quy tắc: sau did/didn't dùng động từ nguyên mẫu. Sửa: I didn't went → I didn't go."
   },
   {
     "day": 19,
     "week": 3,
-    "title": "Did",
-    "aim": "Dùng did trong câu hỏi Past Simple (mọi chủ ngữ (S)).",
-    "rule": "Câu hỏi: Did + chủ ngữ (S) + động từ (V) nguyên mẫu? Did dùng cho TẤT CẢ chủ ngữ (S). Ví dụ: Did you study? Did she go? Did they play?",
+    "title": "Quá khứ đơn — Dấu hiệu quá khứ: yesterday, last..., ...ago",
+    "aim": "Nhận diện từ chỉ thời gian quá khứ.\nChọn thì quá khứ đơn khi có dấu hiệu phù hợp.\nPhân biệt last + thời gian và thời gian + ago.",
+    "rule": "yesterday, last night/week/month/year, ... ago, in + năm quá khứ → thường dùng quá khứ đơn. last đứng trước danh từ thời gian. ago đứng sau khoảng thời gian.",
     "words": [
-      {
-        "en": "did",
-        "vi": "trợ động từ (Aux) quá khứ (hỏi)"
-      },
-      {
-        "en": "Did you...?",
-        "vi": "Bạn có đã...?"
-      },
-      {
-        "en": "Did she...?",
-        "vi": "Cô ấy có đã...?"
-      },
-      {
-        "en": "last year",
-        "vi": "năm ngoái"
-      },
-      {
-        "en": "last month",
-        "vi": "tháng trước"
-      },
-      {
-        "en": "this morning",
-        "vi": "sáng nay"
-      },
-      {
-        "en": "earlier",
-        "vi": "lúc trước"
-      }
+      { "en": "yesterday", "vi": "hôm qua" },
+      { "en": "last night", "vi": "tối qua" },
+      { "en": "last week", "vi": "tuần trước" },
+      { "en": "two days ago", "vi": "hai ngày trước" },
+      { "en": "in 2020", "vi": "vào năm 2020" }
     ],
     "listen": [
-      {
-        "en": "Did you study yesterday?",
-        "vi": "Bạn có học hôm qua không?"
-      },
-      {
-        "en": "Did she go to school?",
-        "vi": "Cô ấy có đi học không?"
-      },
-      {
-        "en": "Did they play football?",
-        "vi": "Họ có chơi bóng không?"
-      },
-      {
-        "en": "Did he eat breakfast?",
-        "vi": "Anh ấy có ăn sáng không?"
-      },
-      {
-        "en": "Did you see the film?",
-        "vi": "Bạn có xem phim không?"
-      },
-      {
-        "en": "Did Nam finish homework?",
-        "vi": "Nam có làm xong bài không?"
-      }
+      { "en": "I cleaned my room yesterday morning.", "vi": "Sáng hôm qua tôi đã dọn phòng." },
+      { "en": "We had dinner together last night.", "vi": "Tối qua chúng tôi ăn tối cùng nhau." },
+      { "en": "I visited my cousin last weekend.", "vi": "Cuối tuần trước tôi đã thăm anh họ." },
+      { "en": "She called me three hours ago.", "vi": "Cô ấy gọi tôi ba tiếng trước." },
+      { "en": "They moved here a week ago.", "vi": "Họ chuyển đến đây một tuần trước." },
+      { "en": "He started school in 2019.", "vi": "Anh ấy bắt đầu đi học năm 2019." }
     ],
     "copy": [
-      "Viết mẫu: Did + chủ ngữ (S) + động từ (V) nguyên mẫu?",
-      "Chép 6 câu hỏi nghe."
+      "Viết: yesterday · last + night/week/month/year · số + ago · in + năm.",
+      "Phân biệt: last week / two days ago.",
+      "Chép 6 câu phần Nghe. Gạch dấu hiệu thời gian."
     ],
     "exercise": [
-      "1. ___ you study yesterday?",
-      "2. ___ she go to school?",
-      "3. ___ they play football?",
-      "4. ___ he eat breakfast?",
-      "5. Trả lời: Did you study? (Yes)",
-      "6. Trả lời: Did she go? (No)",
-      "7. Viết câu hỏi: Bạn có xem phim không?",
-      "8. Viết câu hỏi: Nam có làm bài không?"
+      "Bài 1 — Chọn đáp án:",
+      "1. I ___ my friend yesterday. (meet / met / meets)",
+      "2. We watched a movie ___ night. (yesterday / last / ago)",
+      "3. My family moved here two years ___. (last / ago / today)",
+      "Bài 2 — Chia động từ:",
+      "4. She ___ (finish) her homework last night.",
+      "5. They ___ (go) to the park three days ago.",
+      "Bài 3 — Sắp xếp: we / visit / our teacher / last week",
+      "D — Viết 6 câu về tuần trước, mỗi câu có một dấu hiệu quá khứ."
     ],
     "answers": [
-      "1 Did",
-      "2 Did",
-      "3 Did",
-      "4 Did",
-      "5 Yes, I did.",
-      "6 No, she didn't.",
-      "7 Did you see the film?",
-      "8 Did Nam finish homework?"
+      "B1: 1 met  2 last  3 ago",
+      "B2: 4 finished  5 went",
+      "B3: We visited our teacher last week.",
+      "D: mẫu I studied English yesterday. We visited our grandparents last week."
     ],
-    "recall": "Hỏi phụ huynh: Did you... yesterday?"
+    "recall": "Nói 3 cụm quá khứ và 1 câu với yesterday, 1 câu với ago."
   },
   {
     "day": 20,
     "week": 3,
-    "title": "Didn't",
-    "aim": "Làm câu phủ định Past Simple với didn't + động từ (V).",
-    "rule": "Phủ định: Chủ ngữ (S) + didn't + động từ (V) nguyên mẫu. didn't = did not. Ví dụ: I didn't study. She didn't go. They didn't play.",
+    "title": "Quá khứ đơn — Đọc/viết về ngày hôm qua",
+    "aim": "Đọc đoạn ngắn ở quá khứ đơn và tìm thông tin.\nPhân biệt câu was/were với câu dùng động từ thường.\nViết đoạn ngắn về ngày hôm qua.",
+    "rule": "was/were: trạng thái, vị trí (I was tired). did/didn't: câu hỏi và phủ định với động từ thường (Did you go?). Không dùng did với was/were.",
     "words": [
-      {
-        "en": "didn't",
-        "vi": "không (quá khứ)"
-      },
-      {
-        "en": "forgot",
-        "vi": "đã quên"
-      },
-      {
-        "en": "missed",
-        "vi": "đã bỏ lỡ"
-      },
-      {
-        "en": "failed",
-        "vi": "đã trượt/thất bại"
-      },
-      {
-        "en": "passed",
-        "vi": "đã đỗ/vượt qua"
-      },
-      {
-        "en": "won",
-        "vi": "đã thắng"
-      },
-      {
-        "en": "lost",
-        "vi": "đã thua"
-      }
+      { "en": "housework", "vi": "việc nhà" },
+      { "en": "spent", "vi": "đã dành (thời gian)" },
+      { "en": "relaxing", "vi": "thư giãn" },
+      { "en": "yesterday was...", "vi": "hôm qua là..." },
+      { "en": "in the morning", "vi": "vào buổi sáng" }
     ],
     "listen": [
-      {
-        "en": "I didn't study yesterday.",
-        "vi": "Tôi không học hôm qua."
-      },
-      {
-        "en": "She didn't go to school.",
-        "vi": "Cô ấy không đi học."
-      },
-      {
-        "en": "They didn't play football.",
-        "vi": "Họ không chơi bóng."
-      },
-      {
-        "en": "He didn't eat breakfast.",
-        "vi": "Anh ấy không ăn sáng."
-      },
-      {
-        "en": "We didn't see the film.",
-        "vi": "Chúng tôi không xem phim."
-      },
-      {
-        "en": "Nam didn't finish homework.",
-        "vi": "Nam không làm xong bài."
-      }
+      { "en": "Yesterday was Saturday.", "vi": "Hôm qua là thứ Bảy." },
+      { "en": "I was at home in the morning.", "vi": "Buổi sáng tôi ở nhà." },
+      { "en": "I went to the park with my friends.", "vi": "Tôi đã đi công viên với bạn." },
+      { "en": "Were you at home last night?", "vi": "Tối qua bạn có ở nhà không?" },
+      { "en": "Did you watch TV yesterday?", "vi": "Hôm qua bạn có xem TV không?" },
+      { "en": "I was happy because I spent time with my family.", "vi": "Tôi vui vì đã dành thời gian với gia đình." }
     ],
     "copy": [
-      "Viết mẫu: Chủ ngữ (S) + didn't + động từ (V) nguyên mẫu.",
-      "Chép 6 câu phủ định nghe."
+      "Đọc đoạn A Busy Saturday. Gạch was/were và động từ quá khứ.",
+      "Viết: Were you…? khác Did you + V…?",
+      "Chép 6 câu phần Nghe."
     ],
     "exercise": [
-      "1. I ___ study yesterday.",
-      "2. She ___ go to school.",
-      "3. They ___ play football.",
-      "4. He ___ eat breakfast.",
-      "5. Chuyển: I studied. → phủ định",
-      "6. Chuyển: She went. → phủ định",
-      "7. Dịch: Tôi không học hôm qua.",
-      "8. Dịch: Họ không chơi bóng."
+      "Đọc: Yesterday was Saturday. I was at home in the morning because I was tired. I cleaned my bedroom and helped my mother. In the afternoon, I went to the park with my friends. We played badminton. In the evening, I did my homework. I was happy.",
+      "1. What day was it yesterday?",
+      "2. Why was the writer at home in the morning?",
+      "3. What did the writer do in the afternoon?",
+      "4. ___ you at home last night? (Were / Did)",
+      "5. ___ you watch TV yesterday? (Were / Did)",
+      "6. Sửa: Did they were late?",
+      "7. Sửa: I didn't was tired.",
+      "D — Viết 60–80 từ về ngày hôm qua: was/were, 3 động từ quá khứ, 2 dấu hiệu thời gian."
     ],
     "answers": [
-      "1 didn't",
-      "2 didn't",
-      "3 didn't",
-      "4 didn't",
-      "5 I didn't study.",
-      "6 She didn't go.",
-      "7 I didn't study yesterday.",
-      "8 They didn't play football."
+      "1 Saturday.",
+      "2 Because the writer was tired.",
+      "3 The writer went to the park with friends.",
+      "4 Were  5 Did",
+      "6 Were they late?  7 I wasn't tired.",
+      "D: mẫu Yesterday was Sunday. I was at home in the morning..."
     ],
-    "recall": "Nói 3 câu phủ định quá khứ: I didn't... She didn't..."
+    "recall": "Nói 1 câu was/were và 1 câu hỏi Did. Giải thích khác nhau."
   },
   {
     "day": 21,
     "week": 3,
-    "title": "Kiểm tra tuần 3 — Past Simple",
-    "aim": "Kiểm tra Past Simple: -ed, bất quy tắc, was/were, did/didn't. 25 phút.",
-    "rule": "≥ 14/20 ý là đạt. Dưới 12: ôn ngày 16, 17, 18 trước khi sang tuần 4.",
+    "title": "Quá khứ đơn — Kiểm tra tuần 3",
+    "aim": "Kiểm tra was/were, V-ed, V2 và did/didn't.\nGhi lại động từ sai thường gặp.\nLàm bài trên app phần Luyện tập.",
+    "rule": "Ôn ngày 15–20. ≥ 6/10 trên app là đạt. Sai nhiều: ôn was/were, -ed, V2, did/didn't.",
     "words": [
-      {
-        "en": "Ôn ngày 15–20",
-        "vi": "không học từ mới"
-      }
+      { "en": "Ôn ngày 15–20", "vi": "không học từ mới" }
     ],
     "listen": [
-      {
-        "en": "I studied yesterday.",
-        "vi": "Nhắc lại, gấp vở."
-      },
-      {
-        "en": "She went to school.",
-        "vi": "Nhắc lại."
-      },
-      {
-        "en": "They were happy.",
-        "vi": "Nhắc lại."
-      },
-      {
-        "en": "Did you study?",
-        "vi": "Nhắc lại."
-      },
-      {
-        "en": "I didn't go.",
-        "vi": "Nhắc lại."
-      },
-      {
-        "en": "He was tired.",
-        "vi": "Nhắc lại."
-      }
+      { "en": "I was at home yesterday.", "vi": "Nhắc lại, gấp vở." },
+      { "en": "They played football last Sunday.", "vi": "Nhắc lại." },
+      { "en": "She went to the market.", "vi": "Nhắc lại." },
+      { "en": "We didn't watch TV last night.", "vi": "Nhắc lại." },
+      { "en": "Did you visit your grandparents?", "vi": "Nhắc lại." },
+      { "en": "They were tired after the trip.", "vi": "Nhắc lại." }
     ],
     "copy": [
-      "Không chép. Làm bài kiểm tra vào vở."
+      "Không chép. Làm bài kiểm tra phần Luyện tập."
     ],
     "exercise": [
-      "A. Chia động từ (V) quá khứ (8 điểm): 1. I ___ English. (study)  2. She ___ to school. (go)  3. They ___ football. (play)  4. He ___ TV. (watch)",
-      "5. We ___ a film. (see)  6. I ___ breakfast. (eat)  7. She ___ home. (come)  8. They ___ in Hanoi. (live)",
-      "B. Was/Were (4 điểm): 9. I ___ tired.  10. They ___ happy.  11. She ___ at home.  12. We ___ late.",
-      "C. Did/Didn't (4 điểm): 13. ___ you study?  14. I ___ go. (phủ định)  15. Trả lời: Did she go? (Yes)  16. Trả lời: Did they play? (No)",
-      "D. Dịch (2 điểm): 17. Tôi đã học hôm qua.  18. Cô ấy không đi học."
+      "Làm đề Past Simple trên app (Luyện tập ngày 21).",
+      "Sau khi nộp: chép lại các câu sai.",
+      "Ghi 10 động từ sai hoặc chưa nhớ."
     ],
     "answers": [
-      "A: 1 studied  2 went  3 played  4 watched  5 saw  6 ate  7 came  8 lived",
-      "B: 9 was  10 were  11 was  12 were",
-      "C: 13 Did  14 didn't  15 Yes, she did.  16 No, they didn't.",
-      "D: 17 I studied yesterday.  18 She didn't go to school.",
-      "≥14/20: sang tuần 4."
+      "Đáp án nằm trong bài kiểm tra trên app sau khi nộp.",
+      "≥ 6/10: sang tuần 4. Dưới 5: ôn ngày 15, 17, 18."
     ],
-    "recall": "Đọc to 4 câu quá khứ đúng cho phụ huynh nghe."
+    "recall": "Nói 4 câu đúng: was/were, V-ed, V2, didn't + V1."
   },
   {
     "day": 22,
